@@ -1,0 +1,1501 @@
+date,player,sentiment_score,sentiment_label,text,engagement
+2025-07-01,Vinícius Jr,-0.74,Negative,Looked frustrated.,240
+2025-07-01,Nacho,-0.84,Negative,Not his best game.,1655
+2025-07-01,Nacho,0.37,Positive,Another incredible game!,384
+2025-07-01,Rodrygo,0.97,Positive,Another incredible game!,780
+2025-07-01,Rodrygo,0.07,Neutral,Maintained composure.,1663
+2025-07-01,Modric,-0.4,Negative,Poor passing accuracy.,1100
+2025-07-01,Kroos,-0.9,Negative,Lacked intensity.,112
+2025-07-01,Mendy,0.57,Positive,Top-notch skills and control.,466
+2025-07-01,Camavinga,0.49,Positive,Pure class!,192
+2025-07-02,Nacho,-0.12,Neutral,"Average performance, nothing special.",734
+2025-07-02,Kroos,-0.38,Negative,Bad decision-making throughout.,1367
+2025-07-02,Valverde,0.75,Positive,Another incredible game!,192
+2025-07-02,Mendy,-0.22,Neutral,Maintained composure.,1164
+2025-07-02,Tchouaméni,-0.41,Negative,Bad decision-making throughout.,1329
+2025-07-02,Vinícius Jr,-0.6,Negative,Bad decision-making throughout.,1456
+2025-07-02,Rüdiger,0.71,Positive,Brilliant energy and creativity.,1750
+2025-07-02,Valverde,0.95,Positive,Unreal dribbling today.,1499
+2025-07-02,Bellingham,0.26,Neutral,Decent match overall.,465
+2025-07-02,Vinícius Jr,-0.99,Negative,Very poor finishing.,1130
+2025-07-02,Carvajal,-0.93,Negative,Not his best game.,291
+2025-07-02,Camavinga,-0.55,Negative,Needs to improve soon.,383
+2025-07-02,Nacho,0.52,Positive,Pure class!,668
+2025-07-02,Camavinga,-0.96,Negative,Not his best game.,237
+2025-07-03,Mendy,-0.62,Negative,Very poor finishing.,1439
+2025-07-03,Carvajal,-0.15,Neutral,Decent match overall.,584
+2025-07-03,Bellingham,0.72,Positive,Amazing performance today!,1260
+2025-07-03,Vinícius Jr,0.44,Positive,Top-notch skills and control.,227
+2025-07-03,Vinícius Jr,-0.42,Negative,Lacked intensity.,751
+2025-07-03,Bellingham,0.83,Positive,Brilliant energy and creativity.,354
+2025-07-03,Nacho,-0.92,Negative,Disappointing form.,1245
+2025-07-03,Camavinga,-0.9,Negative,Poor passing accuracy.,1657
+2025-07-03,Bellingham,0.88,Positive,Pure class!,1282
+2025-07-03,Tchouaméni,0.45,Positive,Amazing performance today!,366
+2025-07-03,Camavinga,-0.48,Negative,Disappointing form.,432
+2025-07-03,Camavinga,0.24,Neutral,Decent match overall.,1240
+2025-07-03,Nacho,-0.3,Neutral,Decent match overall.,1415
+2025-07-03,Kroos,-1.0,Negative,Defensively weak today.,460
+2025-07-03,Vinícius Jr,0.67,Positive,Brilliant energy and creativity.,1652
+2025-07-03,Camavinga,-0.43,Negative,Needs to improve soon.,1217
+2025-07-03,Kroos,-0.84,Negative,Disappointing form.,418
+2025-07-04,Tchouaméni,-0.37,Negative,Defensively weak today.,1010
+2025-07-04,Nacho,-0.16,Neutral,Regular day at the office.,1710
+2025-07-04,Lunin,0.36,Positive,World class display!,398
+2025-07-04,Mendy,0.0,Neutral,Maintained composure.,811
+2025-07-04,Valverde,-0.77,Negative,Too many mistakes.,498
+2025-07-04,Rodrygo,-0.96,Negative,Needs to improve soon.,1022
+2025-07-04,Kroos,0.71,Positive,Pure class!,314
+2025-07-04,Carvajal,0.96,Positive,Unreal dribbling today.,1604
+2025-07-04,Kroos,0.02,Neutral,"Average performance, nothing special.",366
+2025-07-04,Vinícius Jr,-0.37,Negative,Disappointing form.,1043
+2025-07-04,Modric,-0.42,Negative,Not his best game.,1339
+2025-07-04,Rodrygo,0.72,Positive,He dominated the midfield.,1095
+2025-07-04,Carvajal,-0.04,Neutral,Regular day at the office.,847
+2025-07-04,Rüdiger,0.73,Positive,So consistent and reliable!,925
+2025-07-04,Carvajal,-0.48,Negative,Poor passing accuracy.,750
+2025-07-05,Carvajal,-0.91,Negative,Lacked intensity.,1869
+2025-07-05,Rodrygo,-0.92,Negative,Too many mistakes.,137
+2025-07-05,Valverde,-0.8,Negative,Too many mistakes.,1402
+2025-07-05,Camavinga,0.24,Neutral,Regular day at the office.,671
+2025-07-05,Vinícius Jr,0.59,Positive,Pure class!,1831
+2025-07-05,Joselu,0.33,Positive,So consistent and reliable!,688
+2025-07-05,Brahim Díaz,-0.34,Negative,Too many mistakes.,1451
+2025-07-05,Modric,0.47,Positive,Pure class!,1946
+2025-07-05,Joselu,-0.78,Negative,Lacked intensity.,1764
+2025-07-05,Rodrygo,-0.82,Negative,Not his best game.,993
+2025-07-05,Bellingham,-0.22,Neutral,Decent match overall.,1443
+2025-07-05,Lunin,0.34,Positive,Top-notch skills and control.,137
+2025-07-05,Kroos,0.24,Neutral,"Average performance, nothing special.",1532
+2025-07-06,Brahim Díaz,-0.63,Negative,Bad decision-making throughout.,1632
+2025-07-06,Rüdiger,0.06,Neutral,Just another match.,1144
+2025-07-06,Mendy,-0.31,Negative,Not his best game.,854
+2025-07-06,Vinícius Jr,0.25,Neutral,Just another match.,1067
+2025-07-06,Modric,-0.29,Neutral,Maintained composure.,1461
+2025-07-06,Mendy,0.43,Positive,World class display!,895
+2025-07-06,Vinícius Jr,-0.87,Negative,Looked frustrated.,135
+2025-07-06,Kroos,-0.91,Negative,Poor passing accuracy.,1067
+2025-07-06,Camavinga,0.95,Positive,Top-notch skills and control.,1283
+2025-07-06,Bellingham,-0.88,Negative,Not his best game.,605
+2025-07-06,Brahim Díaz,-0.4,Negative,Defensively weak today.,266
+2025-07-06,Mendy,-0.62,Negative,Looked frustrated.,453
+2025-07-06,Joselu,-0.08,Neutral,"Average performance, nothing special.",1640
+2025-07-06,Tchouaméni,-0.3,Neutral,Decent match overall.,129
+2025-07-06,Vinícius Jr,0.61,Positive,He dominated the midfield.,1742
+2025-07-06,Nacho,0.15,Neutral,Just another match.,1661
+2025-07-06,Lunin,0.72,Positive,He dominated the midfield.,1052
+2025-07-06,Mendy,-0.75,Negative,Bad decision-making throughout.,130
+2025-07-07,Kroos,0.23,Neutral,"Average performance, nothing special.",1584
+2025-07-07,Kroos,-0.23,Neutral,Maintained composure.,672
+2025-07-07,Lunin,0.53,Positive,World class display!,628
+2025-07-07,Kroos,0.94,Positive,World class display!,552
+2025-07-07,Lunin,0.43,Positive,Another incredible game!,434
+2025-07-07,Bellingham,0.61,Positive,Man of the match!,1851
+2025-07-07,Bellingham,0.09,Neutral,Could have done a bit better.,1093
+2025-07-07,Mendy,-0.92,Negative,Lacked intensity.,1912
+2025-07-07,Camavinga,-0.86,Negative,Not his best game.,1422
+2025-07-07,Bellingham,0.58,Positive,Man of the match!,933
+2025-07-07,Mendy,0.8,Positive,Pure class!,1495
+2025-07-07,Vinícius Jr,0.32,Positive,So consistent and reliable!,1905
+2025-07-07,Modric,-0.64,Negative,Disappointing form.,380
+2025-07-07,Brahim Díaz,-0.44,Negative,Defensively weak today.,584
+2025-07-07,Camavinga,-0.31,Negative,Too many mistakes.,423
+2025-07-07,Rodrygo,-0.03,Neutral,Just another match.,253
+2025-07-08,Brahim Díaz,-0.81,Negative,Defensively weak today.,299
+2025-07-08,Vinícius Jr,0.04,Neutral,Wasn't heavily involved.,1562
+2025-07-08,Brahim Díaz,-0.65,Negative,Defensively weak today.,187
+2025-07-08,Nacho,-0.12,Neutral,Solid but not spectacular.,1207
+2025-07-08,Rüdiger,0.55,Positive,Pure class!,1809
+2025-07-08,Mendy,-0.06,Neutral,Regular day at the office.,1101
+2025-07-08,Nacho,-0.83,Negative,Very poor finishing.,1421
+2025-07-08,Mendy,-0.11,Neutral,Maintained composure.,517
+2025-07-08,Rodrygo,-0.18,Neutral,Wasn't heavily involved.,672
+2025-07-08,Tchouaméni,-0.55,Negative,Defensively weak today.,1575
+2025-07-08,Nacho,-0.38,Negative,Defensively weak today.,1815
+2025-07-08,Rüdiger,-0.45,Negative,Disappointing form.,196
+2025-07-08,Carvajal,0.98,Positive,Pure class!,1067
+2025-07-08,Rodrygo,-0.06,Neutral,Solid but not spectacular.,1610
+2025-07-08,Modric,0.6,Positive,Amazing performance today!,1268
+2025-07-09,Modric,0.85,Positive,So consistent and reliable!,270
+2025-07-09,Camavinga,0.81,Positive,Man of the match!,1694
+2025-07-09,Modric,-0.72,Negative,Defensively weak today.,347
+2025-07-09,Mendy,0.23,Neutral,Just another match.,940
+2025-07-09,Nacho,0.15,Neutral,Kept it simple.,637
+2025-07-09,Carvajal,-0.58,Negative,Not his best game.,656
+2025-07-09,Rüdiger,-0.95,Negative,Looked frustrated.,1871
+2025-07-09,Valverde,0.68,Positive,Another incredible game!,369
+2025-07-09,Carvajal,0.63,Positive,World class display!,1093
+2025-07-09,Rüdiger,-0.14,Neutral,Regular day at the office.,1062
+2025-07-09,Modric,-0.93,Negative,Bad decision-making throughout.,116
+2025-07-10,Rüdiger,0.59,Positive,Pure class!,965
+2025-07-10,Joselu,-0.35,Negative,Disappointing form.,1402
+2025-07-10,Camavinga,-0.24,Neutral,"Average performance, nothing special.",1837
+2025-07-10,Rodrygo,-0.83,Negative,Needs to improve soon.,790
+2025-07-10,Rüdiger,0.37,Positive,Another incredible game!,252
+2025-07-10,Camavinga,0.12,Neutral,Regular day at the office.,321
+2025-07-10,Bellingham,-0.86,Negative,Defensively weak today.,1140
+2025-07-10,Vinícius Jr,0.91,Positive,So consistent and reliable!,167
+2025-07-10,Bellingham,-0.09,Neutral,Played okay today.,979
+2025-07-10,Rüdiger,0.36,Positive,He dominated the midfield.,560
+2025-07-10,Mendy,0.13,Neutral,Played okay today.,1357
+2025-07-10,Joselu,-0.25,Neutral,Played okay today.,490
+2025-07-10,Mendy,-0.67,Negative,Bad decision-making throughout.,1907
+2025-07-10,Valverde,-0.02,Neutral,Could have done a bit better.,1424
+2025-07-10,Nacho,-0.95,Negative,Looked frustrated.,640
+2025-07-11,Bellingham,0.56,Positive,Top-notch skills and control.,637
+2025-07-11,Lunin,-0.72,Negative,Lacked intensity.,1697
+2025-07-11,Kroos,-0.27,Neutral,Just another match.,1425
+2025-07-11,Vinícius Jr,-0.45,Negative,Defensively weak today.,229
+2025-07-11,Rüdiger,0.14,Neutral,Kept it simple.,993
+2025-07-11,Rodrygo,0.66,Positive,Unreal dribbling today.,561
+2025-07-11,Valverde,-0.51,Negative,Bad decision-making throughout.,863
+2025-07-11,Valverde,-0.78,Negative,Poor passing accuracy.,645
+2025-07-11,Bellingham,-0.52,Negative,Lacked intensity.,891
+2025-07-11,Kroos,-0.94,Negative,Very poor finishing.,1375
+2025-07-11,Nacho,0.36,Positive,World class display!,543
+2025-07-11,Kroos,-0.91,Negative,Too many mistakes.,1047
+2025-07-11,Lunin,-0.72,Negative,Lacked intensity.,843
+2025-07-12,Nacho,0.33,Positive,Unreal dribbling today.,522
+2025-07-12,Bellingham,-0.97,Negative,Too many mistakes.,1567
+2025-07-12,Modric,0.31,Positive,Amazing performance today!,1898
+2025-07-12,Tchouaméni,-0.93,Negative,Looked frustrated.,248
+2025-07-12,Rodrygo,-0.56,Negative,Bad decision-making throughout.,1200
+2025-07-12,Brahim Díaz,0.83,Positive,So consistent and reliable!,106
+2025-07-12,Camavinga,-0.65,Negative,Disappointing form.,250
+2025-07-12,Nacho,-0.54,Negative,Disappointing form.,821
+2025-07-12,Vinícius Jr,0.92,Positive,Amazing performance today!,1009
+2025-07-12,Valverde,-0.58,Negative,Looked frustrated.,1000
+2025-07-12,Kroos,-0.2,Neutral,Just another match.,477
+2025-07-13,Nacho,0.12,Neutral,Solid but not spectacular.,182
+2025-07-13,Modric,0.61,Positive,Brilliant energy and creativity.,928
+2025-07-13,Nacho,-0.21,Neutral,Just another match.,1299
+2025-07-13,Bellingham,-0.64,Negative,Too many mistakes.,1822
+2025-07-13,Brahim Díaz,-0.68,Negative,Very poor finishing.,1926
+2025-07-13,Modric,0.49,Positive,Top-notch skills and control.,1937
+2025-07-13,Rodrygo,0.77,Positive,He dominated the midfield.,1883
+2025-07-13,Carvajal,0.0,Neutral,Decent match overall.,1632
+2025-07-13,Carvajal,0.14,Neutral,Solid but not spectacular.,1923
+2025-07-13,Modric,-0.65,Negative,Lacked intensity.,451
+2025-07-13,Rodrygo,0.02,Neutral,Maintained composure.,1969
+2025-07-13,Valverde,-0.78,Negative,Very poor finishing.,414
+2025-07-13,Kroos,0.29,Neutral,Decent match overall.,1600
+2025-07-13,Valverde,0.17,Neutral,Regular day at the office.,1800
+2025-07-14,Joselu,-0.02,Neutral,Regular day at the office.,1014
+2025-07-14,Modric,0.43,Positive,So consistent and reliable!,1735
+2025-07-14,Rodrygo,0.61,Positive,Man of the match!,1652
+2025-07-14,Brahim Díaz,-0.85,Negative,Too many mistakes.,1110
+2025-07-14,Joselu,-0.88,Negative,Lacked intensity.,211
+2025-07-14,Tchouaméni,0.64,Positive,World class display!,1049
+2025-07-14,Camavinga,0.77,Positive,Amazing performance today!,1892
+2025-07-14,Brahim Díaz,-0.02,Neutral,Regular day at the office.,556
+2025-07-14,Rüdiger,-0.03,Neutral,Played okay today.,830
+2025-07-14,Kroos,0.53,Positive,He dominated the midfield.,368
+2025-07-14,Carvajal,-0.51,Negative,Looked frustrated.,646
+2025-07-15,Carvajal,0.77,Positive,Another incredible game!,1684
+2025-07-15,Camavinga,-0.43,Negative,Needs to improve soon.,907
+2025-07-15,Bellingham,0.94,Positive,World class display!,1433
+2025-07-15,Camavinga,-0.04,Neutral,Just another match.,1143
+2025-07-15,Tchouaméni,0.41,Positive,Pure class!,800
+2025-07-15,Rüdiger,0.71,Positive,World class display!,1009
+2025-07-15,Nacho,0.38,Positive,World class display!,1126
+2025-07-15,Rüdiger,-0.15,Neutral,Could have done a bit better.,434
+2025-07-16,Rüdiger,-0.35,Negative,Defensively weak today.,1113
+2025-07-16,Tchouaméni,0.72,Positive,Unreal dribbling today.,1884
+2025-07-16,Brahim Díaz,-0.58,Negative,Disappointing form.,1718
+2025-07-16,Modric,-0.7,Negative,Defensively weak today.,252
+2025-07-16,Bellingham,0.36,Positive,Man of the match!,1624
+2025-07-16,Carvajal,0.77,Positive,Brilliant energy and creativity.,945
+2025-07-16,Camavinga,-0.56,Negative,Very poor finishing.,653
+2025-07-16,Camavinga,0.75,Positive,Another incredible game!,1248
+2025-07-16,Lunin,0.09,Neutral,Decent match overall.,1195
+2025-07-16,Lunin,0.02,Neutral,Could have done a bit better.,637
+2025-07-16,Lunin,0.43,Positive,Pure class!,1738
+2025-07-16,Lunin,-0.22,Neutral,Solid but not spectacular.,1590
+2025-07-16,Valverde,-0.66,Negative,Looked frustrated.,1488
+2025-07-17,Kroos,0.36,Positive,He dominated the midfield.,1519
+2025-07-17,Camavinga,0.58,Positive,Brilliant energy and creativity.,1544
+2025-07-17,Carvajal,-0.21,Neutral,Just another match.,193
+2025-07-17,Brahim Díaz,0.0,Neutral,"Average performance, nothing special.",1921
+2025-07-17,Brahim Díaz,-0.39,Negative,Looked frustrated.,1484
+2025-07-17,Vinícius Jr,0.46,Positive,Top-notch skills and control.,678
+2025-07-17,Vinícius Jr,-0.59,Negative,Poor passing accuracy.,1302
+2025-07-17,Camavinga,0.56,Positive,He dominated the midfield.,1338
+2025-07-17,Camavinga,0.55,Positive,World class display!,1333
+2025-07-17,Joselu,-0.59,Negative,Needs to improve soon.,535
+2025-07-17,Rüdiger,0.98,Positive,Pure class!,295
+2025-07-17,Mendy,-0.0,Neutral,Regular day at the office.,1503
+2025-07-17,Tchouaméni,-0.04,Neutral,Kept it simple.,539
+2025-07-17,Bellingham,-0.57,Negative,Needs to improve soon.,775
+2025-07-18,Nacho,0.28,Neutral,Decent match overall.,1022
+2025-07-18,Modric,0.64,Positive,Another incredible game!,1922
+2025-07-18,Camavinga,-0.37,Negative,Bad decision-making throughout.,907
+2025-07-18,Brahim Díaz,-0.2,Neutral,Regular day at the office.,1309
+2025-07-18,Mendy,-0.16,Neutral,Just another match.,373
+2025-07-18,Tchouaméni,0.35,Positive,He dominated the midfield.,1709
+2025-07-18,Lunin,0.7,Positive,Brilliant energy and creativity.,974
+2025-07-18,Nacho,0.09,Neutral,Decent match overall.,204
+2025-07-18,Rodrygo,0.51,Positive,Man of the match!,165
+2025-07-18,Vinícius Jr,0.25,Neutral,Kept it simple.,281
+2025-07-18,Joselu,-0.5,Negative,Disappointing form.,1081
+2025-07-19,Valverde,0.28,Neutral,"Average performance, nothing special.",133
+2025-07-19,Lunin,0.46,Positive,So consistent and reliable!,1531
+2025-07-19,Joselu,-0.84,Negative,Needs to improve soon.,740
+2025-07-19,Modric,-0.14,Neutral,Could have done a bit better.,226
+2025-07-19,Rüdiger,-0.69,Negative,Bad decision-making throughout.,1499
+2025-07-19,Lunin,0.56,Positive,So consistent and reliable!,355
+2025-07-19,Brahim Díaz,-0.93,Negative,Looked frustrated.,173
+2025-07-19,Camavinga,-0.01,Neutral,Kept it simple.,1718
+2025-07-19,Bellingham,-0.43,Negative,Looked frustrated.,1926
+2025-07-20,Camavinga,0.76,Positive,World class display!,1880
+2025-07-20,Brahim Díaz,-0.93,Negative,Poor passing accuracy.,138
+2025-07-20,Bellingham,-0.32,Negative,Disappointing form.,603
+2025-07-20,Brahim Díaz,-0.11,Neutral,Decent match overall.,1832
+2025-07-20,Vinícius Jr,-0.66,Negative,Too many mistakes.,984
+2025-07-20,Joselu,-0.59,Negative,Bad decision-making throughout.,1806
+2025-07-20,Vinícius Jr,0.02,Neutral,Played okay today.,1870
+2025-07-20,Modric,0.23,Neutral,Could have done a bit better.,1962
+2025-07-20,Brahim Díaz,-0.19,Neutral,Decent match overall.,1874
+2025-07-20,Modric,-0.55,Negative,Very poor finishing.,447
+2025-07-20,Bellingham,0.38,Positive,World class display!,659
+2025-07-20,Valverde,0.42,Positive,Amazing performance today!,503
+2025-07-20,Rüdiger,0.74,Positive,Top-notch skills and control.,1654
+2025-07-21,Vinícius Jr,-0.77,Negative,Poor passing accuracy.,900
+2025-07-21,Modric,-0.14,Neutral,Solid but not spectacular.,1568
+2025-07-21,Brahim Díaz,0.68,Positive,Unreal dribbling today.,1850
+2025-07-21,Joselu,-0.88,Negative,Bad decision-making throughout.,1904
+2025-07-21,Tchouaméni,-0.37,Negative,Needs to improve soon.,1757
+2025-07-21,Modric,0.24,Neutral,"Average performance, nothing special.",231
+2025-07-21,Modric,-0.15,Neutral,Solid but not spectacular.,1848
+2025-07-21,Camavinga,0.71,Positive,So consistent and reliable!,299
+2025-07-21,Modric,0.82,Positive,Amazing performance today!,1929
+2025-07-21,Brahim Díaz,-0.19,Neutral,Could have done a bit better.,176
+2025-07-22,Rüdiger,0.06,Neutral,Wasn't heavily involved.,865
+2025-07-22,Rüdiger,-0.02,Neutral,"Average performance, nothing special.",1363
+2025-07-22,Vinícius Jr,0.55,Positive,Man of the match!,585
+2025-07-22,Camavinga,-0.31,Negative,Poor passing accuracy.,813
+2025-07-22,Valverde,-0.26,Neutral,Played okay today.,1031
+2025-07-22,Brahim Díaz,0.47,Positive,Amazing performance today!,1211
+2025-07-22,Nacho,0.71,Positive,Another incredible game!,863
+2025-07-22,Camavinga,-0.82,Negative,Very poor finishing.,1034
+2025-07-22,Lunin,-0.96,Negative,Very poor finishing.,903
+2025-07-22,Brahim Díaz,0.09,Neutral,Maintained composure.,247
+2025-07-23,Kroos,-0.19,Neutral,Solid but not spectacular.,1392
+2025-07-23,Rodrygo,0.35,Positive,Top-notch skills and control.,1660
+2025-07-23,Kroos,-0.73,Negative,Poor passing accuracy.,434
+2025-07-23,Lunin,0.76,Positive,Pure class!,246
+2025-07-23,Camavinga,-0.48,Negative,Very poor finishing.,1769
+2025-07-23,Rodrygo,0.9,Positive,Another incredible game!,1887
+2025-07-23,Kroos,0.64,Positive,Amazing performance today!,606
+2025-07-23,Kroos,0.11,Neutral,Kept it simple.,1834
+2025-07-23,Rodrygo,-0.87,Negative,Looked frustrated.,1968
+2025-07-23,Nacho,-0.05,Neutral,Could have done a bit better.,545
+2025-07-23,Vinícius Jr,0.5,Positive,Another incredible game!,878
+2025-07-23,Mendy,0.56,Positive,Unreal dribbling today.,733
+2025-07-23,Bellingham,-0.15,Neutral,"Average performance, nothing special.",708
+2025-07-23,Vinícius Jr,0.77,Positive,Top-notch skills and control.,100
+2025-07-23,Tchouaméni,0.85,Positive,So consistent and reliable!,951
+2025-07-23,Rodrygo,-0.76,Negative,Disappointing form.,823
+2025-07-23,Bellingham,0.81,Positive,Top-notch skills and control.,927
+2025-07-24,Bellingham,-0.32,Negative,Poor passing accuracy.,1757
+2025-07-24,Tchouaméni,0.92,Positive,So consistent and reliable!,1934
+2025-07-24,Vinícius Jr,-0.31,Negative,Very poor finishing.,577
+2025-07-24,Mendy,-0.7,Negative,Poor passing accuracy.,1959
+2025-07-24,Camavinga,0.85,Positive,So consistent and reliable!,699
+2025-07-24,Kroos,-0.34,Negative,Bad decision-making throughout.,595
+2025-07-24,Kroos,0.31,Positive,So consistent and reliable!,467
+2025-07-24,Kroos,-0.88,Negative,Bad decision-making throughout.,1923
+2025-07-24,Kroos,-0.22,Neutral,Solid but not spectacular.,1523
+2025-07-24,Kroos,0.09,Neutral,Maintained composure.,1652
+2025-07-24,Kroos,-0.18,Neutral,"Average performance, nothing special.",921
+2025-07-24,Brahim Díaz,0.34,Positive,Pure class!,1259
+2025-07-24,Mendy,0.91,Positive,So consistent and reliable!,171
+2025-07-24,Camavinga,0.36,Positive,Unreal dribbling today.,722
+2025-07-25,Joselu,0.1,Neutral,"Average performance, nothing special.",956
+2025-07-25,Rüdiger,-0.01,Neutral,Maintained composure.,1820
+2025-07-25,Nacho,-0.27,Neutral,Wasn't heavily involved.,832
+2025-07-25,Rodrygo,-0.81,Negative,Too many mistakes.,1780
+2025-07-25,Brahim Díaz,0.71,Positive,Man of the match!,1166
+2025-07-25,Modric,-0.42,Negative,Disappointing form.,986
+2025-07-25,Mendy,-0.1,Neutral,"Average performance, nothing special.",124
+2025-07-25,Carvajal,0.79,Positive,Unreal dribbling today.,644
+2025-07-25,Joselu,-0.99,Negative,Looked frustrated.,695
+2025-07-25,Modric,0.65,Positive,Unreal dribbling today.,1643
+2025-07-26,Rodrygo,-0.89,Negative,Very poor finishing.,1202
+2025-07-26,Mendy,0.8,Positive,Another incredible game!,1654
+2025-07-26,Brahim Díaz,0.08,Neutral,Decent match overall.,657
+2025-07-26,Lunin,-0.31,Negative,Bad decision-making throughout.,1549
+2025-07-26,Joselu,0.76,Positive,World class display!,1142
+2025-07-26,Rüdiger,-0.48,Negative,Not his best game.,1344
+2025-07-26,Bellingham,0.43,Positive,Unreal dribbling today.,1986
+2025-07-26,Tchouaméni,-0.02,Neutral,Maintained composure.,110
+2025-07-26,Modric,-0.71,Negative,Poor passing accuracy.,1846
+2025-07-26,Nacho,0.28,Neutral,Regular day at the office.,333
+2025-07-26,Bellingham,0.92,Positive,Pure class!,922
+2025-07-26,Kroos,0.04,Neutral,Just another match.,660
+2025-07-26,Tchouaméni,-0.29,Neutral,Decent match overall.,1491
+2025-07-26,Modric,0.22,Neutral,Could have done a bit better.,1499
+2025-07-27,Valverde,-0.93,Negative,Poor passing accuracy.,1121
+2025-07-27,Kroos,0.31,Positive,Unreal dribbling today.,701
+2025-07-27,Vinícius Jr,-0.43,Negative,Not his best game.,1505
+2025-07-27,Modric,0.69,Positive,Brilliant energy and creativity.,672
+2025-07-27,Mendy,0.51,Positive,Top-notch skills and control.,1125
+2025-07-27,Kroos,0.81,Positive,Brilliant energy and creativity.,615
+2025-07-27,Joselu,0.39,Positive,Unreal dribbling today.,1790
+2025-07-27,Lunin,-0.31,Negative,Defensively weak today.,1868
+2025-07-27,Lunin,-0.59,Negative,Defensively weak today.,341
+2025-07-27,Camavinga,0.96,Positive,So consistent and reliable!,1276
+2025-07-27,Lunin,-0.27,Neutral,Played okay today.,1077
+2025-07-27,Lunin,0.21,Neutral,Solid but not spectacular.,1483
+2025-07-27,Nacho,-0.4,Negative,Poor passing accuracy.,1873
+2025-07-28,Joselu,0.72,Positive,Brilliant energy and creativity.,965
+2025-07-28,Brahim Díaz,-0.54,Negative,Poor passing accuracy.,1965
+2025-07-28,Vinícius Jr,-0.06,Neutral,Maintained composure.,190
+2025-07-28,Carvajal,-0.2,Neutral,Solid but not spectacular.,139
+2025-07-28,Lunin,-0.04,Neutral,Maintained composure.,1181
+2025-07-28,Brahim Díaz,-0.09,Neutral,Just another match.,1727
+2025-07-28,Joselu,-0.97,Negative,Not his best game.,624
+2025-07-28,Valverde,0.07,Neutral,Kept it simple.,1437
+2025-07-28,Rodrygo,-0.85,Negative,Looked frustrated.,1908
+2025-07-28,Vinícius Jr,0.54,Positive,So consistent and reliable!,811
+2025-07-28,Mendy,0.93,Positive,Brilliant energy and creativity.,564
+2025-07-28,Carvajal,0.42,Positive,Amazing performance today!,763
+2025-07-28,Mendy,-0.74,Negative,Very poor finishing.,763
+2025-07-28,Camavinga,0.61,Positive,Amazing performance today!,1060
+2025-07-28,Modric,0.28,Neutral,Regular day at the office.,1438
+2025-07-28,Rüdiger,-0.21,Neutral,Regular day at the office.,361
+2025-07-28,Carvajal,-0.69,Negative,Not his best game.,535
+2025-07-29,Rodrygo,-0.85,Negative,Too many mistakes.,1213
+2025-07-29,Rüdiger,-0.77,Negative,Disappointing form.,1796
+2025-07-29,Lunin,-0.43,Negative,Too many mistakes.,970
+2025-07-29,Bellingham,0.07,Neutral,Wasn't heavily involved.,1169
+2025-07-29,Vinícius Jr,0.06,Neutral,Could have done a bit better.,1925
+2025-07-29,Modric,0.52,Positive,Brilliant energy and creativity.,470
+2025-07-29,Lunin,-0.77,Negative,Very poor finishing.,1249
+2025-07-29,Carvajal,-0.47,Negative,Poor passing accuracy.,241
+2025-07-29,Lunin,-0.3,Neutral,Wasn't heavily involved.,1628
+2025-07-29,Mendy,0.63,Positive,Another incredible game!,1859
+2025-07-29,Nacho,0.83,Positive,He dominated the midfield.,477
+2025-07-29,Brahim Díaz,0.87,Positive,Top-notch skills and control.,1748
+2025-07-30,Kroos,0.86,Positive,Unreal dribbling today.,176
+2025-07-30,Kroos,-0.79,Negative,Too many mistakes.,1645
+2025-07-30,Joselu,0.89,Positive,Pure class!,391
+2025-07-30,Lunin,-0.03,Neutral,"Average performance, nothing special.",1432
+2025-07-30,Modric,0.93,Positive,Top-notch skills and control.,664
+2025-07-30,Camavinga,0.98,Positive,Unreal dribbling today.,969
+2025-07-30,Modric,-0.23,Neutral,Could have done a bit better.,881
+2025-07-30,Joselu,0.25,Neutral,Could have done a bit better.,1661
+2025-07-30,Valverde,-0.63,Negative,Looked frustrated.,1276
+2025-07-30,Carvajal,0.78,Positive,Pure class!,1452
+2025-07-30,Modric,-0.17,Neutral,Played okay today.,344
+2025-07-30,Valverde,0.68,Positive,Another incredible game!,163
+2025-07-31,Rodrygo,0.12,Neutral,Solid but not spectacular.,423
+2025-07-31,Nacho,-0.28,Neutral,Maintained composure.,1433
+2025-07-31,Rodrygo,0.45,Positive,Amazing performance today!,1427
+2025-07-31,Brahim Díaz,0.44,Positive,Pure class!,1532
+2025-07-31,Kroos,-0.01,Neutral,Could have done a bit better.,1953
+2025-07-31,Camavinga,-0.2,Neutral,"Average performance, nothing special.",1478
+2025-07-31,Rodrygo,-0.76,Negative,Looked frustrated.,1552
+2025-07-31,Tchouaméni,-0.8,Negative,Disappointing form.,500
+2025-07-31,Mendy,0.12,Neutral,"Average performance, nothing special.",909
+2025-07-31,Mendy,0.9,Positive,Unreal dribbling today.,698
+2025-07-31,Brahim Díaz,0.43,Positive,Amazing performance today!,453
+2025-07-31,Tchouaméni,0.47,Positive,Another incredible game!,561
+2025-07-31,Carvajal,0.58,Positive,Another incredible game!,870
+2025-07-31,Rodrygo,0.26,Neutral,Decent match overall.,746
+2025-08-01,Vinícius Jr,-0.47,Negative,Needs to improve soon.,557
+2025-08-01,Vinícius Jr,0.18,Neutral,Regular day at the office.,473
+2025-08-01,Modric,-0.66,Negative,Not his best game.,1014
+2025-08-01,Tchouaméni,-0.51,Negative,Needs to improve soon.,1416
+2025-08-01,Joselu,-0.16,Neutral,Maintained composure.,1590
+2025-08-01,Joselu,0.22,Neutral,"Average performance, nothing special.",1133
+2025-08-01,Lunin,-0.27,Neutral,Regular day at the office.,1519
+2025-08-01,Rüdiger,0.11,Neutral,Decent match overall.,644
+2025-08-01,Rüdiger,-0.58,Negative,Too many mistakes.,1243
+2025-08-01,Valverde,0.96,Positive,Amazing performance today!,1964
+2025-08-01,Vinícius Jr,0.77,Positive,Pure class!,1368
+2025-08-01,Vinícius Jr,-0.85,Negative,Needs to improve soon.,393
+2025-08-01,Valverde,0.35,Positive,Amazing performance today!,998
+2025-08-01,Rüdiger,0.65,Positive,So consistent and reliable!,1938
+2025-08-01,Mendy,0.27,Neutral,Regular day at the office.,1541
+2025-08-02,Nacho,0.74,Positive,Amazing performance today!,1934
+2025-08-02,Kroos,-0.6,Negative,Lacked intensity.,279
+2025-08-02,Carvajal,0.82,Positive,He dominated the midfield.,1492
+2025-08-02,Nacho,-0.24,Neutral,Wasn't heavily involved.,1457
+2025-08-02,Rüdiger,0.74,Positive,Brilliant energy and creativity.,723
+2025-08-02,Vinícius Jr,-0.55,Negative,Lacked intensity.,897
+2025-08-02,Tchouaméni,0.93,Positive,Amazing performance today!,1944
+2025-08-02,Modric,-0.17,Neutral,Could have done a bit better.,962
+2025-08-02,Rüdiger,0.01,Neutral,Maintained composure.,1034
+2025-08-02,Brahim Díaz,0.99,Positive,World class display!,1779
+2025-08-02,Lunin,-0.86,Negative,Disappointing form.,1611
+2025-08-02,Mendy,-0.22,Neutral,"Average performance, nothing special.",646
+2025-08-02,Valverde,-0.21,Neutral,Regular day at the office.,388
+2025-08-03,Tchouaméni,-0.41,Negative,Needs to improve soon.,589
+2025-08-03,Camavinga,-0.86,Negative,Not his best game.,1719
+2025-08-03,Mendy,-0.54,Negative,Defensively weak today.,332
+2025-08-03,Valverde,-0.29,Neutral,Decent match overall.,1034
+2025-08-03,Joselu,-0.28,Neutral,Wasn't heavily involved.,1226
+2025-08-03,Vinícius Jr,0.15,Neutral,Regular day at the office.,987
+2025-08-03,Rüdiger,-0.93,Negative,Bad decision-making throughout.,1356
+2025-08-03,Kroos,0.62,Positive,Amazing performance today!,1687
+2025-08-03,Nacho,-0.64,Negative,Not his best game.,1512
+2025-08-03,Rodrygo,0.77,Positive,Unreal dribbling today.,1663
+2025-08-03,Kroos,0.74,Positive,Pure class!,529
+2025-08-03,Carvajal,0.23,Neutral,Decent match overall.,860
+2025-08-03,Joselu,-0.41,Negative,Lacked intensity.,730
+2025-08-03,Joselu,0.11,Neutral,Regular day at the office.,716
+2025-08-03,Kroos,-0.06,Neutral,Wasn't heavily involved.,1679
+2025-08-03,Joselu,-0.82,Negative,Looked frustrated.,574
+2025-08-04,Bellingham,0.64,Positive,Top-notch skills and control.,802
+2025-08-04,Tchouaméni,0.84,Positive,Pure class!,1143
+2025-08-04,Valverde,-0.44,Negative,Very poor finishing.,779
+2025-08-04,Rodrygo,-0.03,Neutral,Kept it simple.,1255
+2025-08-04,Tchouaméni,-0.87,Negative,Looked frustrated.,316
+2025-08-04,Carvajal,0.74,Positive,Brilliant energy and creativity.,245
+2025-08-04,Valverde,0.53,Positive,Brilliant energy and creativity.,566
+2025-08-04,Vinícius Jr,0.44,Positive,Amazing performance today!,1434
+2025-08-04,Mendy,0.35,Positive,Pure class!,960
+2025-08-04,Carvajal,-0.54,Negative,Lacked intensity.,1487
+2025-08-04,Carvajal,-0.06,Neutral,Just another match.,382
+2025-08-04,Carvajal,0.67,Positive,He dominated the midfield.,699
+2025-08-04,Kroos,-0.41,Negative,Too many mistakes.,1502
+2025-08-05,Camavinga,-0.76,Negative,Poor passing accuracy.,1506
+2025-08-05,Vinícius Jr,-0.06,Neutral,Just another match.,877
+2025-08-05,Brahim Díaz,-0.24,Neutral,Decent match overall.,550
+2025-08-05,Nacho,-0.13,Neutral,Solid but not spectacular.,1689
+2025-08-05,Joselu,-0.71,Negative,Bad decision-making throughout.,1316
+2025-08-05,Brahim Díaz,0.02,Neutral,Maintained composure.,1807
+2025-08-05,Tchouaméni,0.18,Neutral,Wasn't heavily involved.,881
+2025-08-05,Tchouaméni,-0.44,Negative,Lacked intensity.,875
+2025-08-05,Carvajal,0.57,Positive,Pure class!,1351
+2025-08-05,Mendy,-0.81,Negative,Poor passing accuracy.,334
+2025-08-05,Rodrygo,0.89,Positive,World class display!,1040
+2025-08-05,Nacho,-0.78,Negative,Looked frustrated.,692
+2025-08-05,Tchouaméni,0.68,Positive,So consistent and reliable!,1678
+2025-08-05,Mendy,-0.58,Negative,Looked frustrated.,549
+2025-08-05,Mendy,-0.65,Negative,Needs to improve soon.,876
+2025-08-06,Lunin,0.51,Positive,Another incredible game!,253
+2025-08-06,Carvajal,0.24,Neutral,"Average performance, nothing special.",1554
+2025-08-06,Camavinga,-0.48,Negative,Defensively weak today.,529
+2025-08-06,Lunin,-0.62,Negative,Lacked intensity.,1582
+2025-08-06,Nacho,0.02,Neutral,Kept it simple.,1093
+2025-08-06,Kroos,-0.87,Negative,Lacked intensity.,1135
+2025-08-06,Nacho,-0.15,Neutral,Decent match overall.,1516
+2025-08-06,Vinícius Jr,0.3,Neutral,Maintained composure.,978
+2025-08-06,Carvajal,-0.6,Negative,Very poor finishing.,544
+2025-08-06,Rodrygo,0.58,Positive,Brilliant energy and creativity.,758
+2025-08-06,Carvajal,-0.04,Neutral,Maintained composure.,1749
+2025-08-06,Joselu,0.06,Neutral,Played okay today.,1010
+2025-08-06,Mendy,-0.2,Neutral,Regular day at the office.,498
+2025-08-06,Bellingham,-0.48,Negative,Poor passing accuracy.,1068
+2025-08-06,Camavinga,0.24,Neutral,Solid but not spectacular.,758
+2025-08-06,Carvajal,0.57,Positive,He dominated the midfield.,420
+2025-08-06,Brahim Díaz,0.52,Positive,Man of the match!,987
+2025-08-06,Lunin,-0.77,Negative,Lacked intensity.,1945
+2025-08-06,Lunin,0.87,Positive,Another incredible game!,844
+2025-08-06,Rodrygo,-0.39,Negative,Lacked intensity.,1258
+2025-08-06,Valverde,0.71,Positive,So consistent and reliable!,594
+2025-08-07,Mendy,-0.69,Negative,Lacked intensity.,1454
+2025-08-07,Tchouaméni,0.48,Positive,So consistent and reliable!,1767
+2025-08-07,Nacho,0.46,Positive,Top-notch skills and control.,1125
+2025-08-07,Brahim Díaz,-0.64,Negative,Needs to improve soon.,348
+2025-08-07,Mendy,-0.73,Negative,Bad decision-making throughout.,1331
+2025-08-07,Rodrygo,-0.33,Negative,Lacked intensity.,525
+2025-08-07,Bellingham,-0.52,Negative,Too many mistakes.,1409
+2025-08-07,Tchouaméni,0.17,Neutral,Could have done a bit better.,1585
+2025-08-07,Carvajal,-0.99,Negative,Bad decision-making throughout.,205
+2025-08-07,Modric,-0.18,Neutral,Decent match overall.,1405
+2025-08-07,Rüdiger,-0.82,Negative,Too many mistakes.,848
+2025-08-07,Lunin,0.26,Neutral,Decent match overall.,122
+2025-08-08,Valverde,0.66,Positive,So consistent and reliable!,1054
+2025-08-08,Valverde,-0.56,Negative,Lacked intensity.,1599
+2025-08-08,Valverde,0.02,Neutral,Solid but not spectacular.,1474
+2025-08-08,Carvajal,-0.05,Neutral,Wasn't heavily involved.,1541
+2025-08-08,Joselu,0.51,Positive,Pure class!,535
+2025-08-08,Brahim Díaz,0.07,Neutral,Regular day at the office.,1639
+2025-08-08,Carvajal,0.54,Positive,Brilliant energy and creativity.,562
+2025-08-08,Rodrygo,0.13,Neutral,"Average performance, nothing special.",1116
+2025-08-08,Brahim Díaz,-0.24,Neutral,"Average performance, nothing special.",139
+2025-08-08,Nacho,0.24,Neutral,Kept it simple.,1642
+2025-08-08,Lunin,-0.19,Neutral,Regular day at the office.,507
+2025-08-08,Bellingham,-0.76,Negative,Needs to improve soon.,1285
+2025-08-08,Joselu,0.77,Positive,Another incredible game!,1168
+2025-08-08,Lunin,-0.09,Neutral,Could have done a bit better.,1087
+2025-08-09,Rodrygo,0.69,Positive,He dominated the midfield.,1191
+2025-08-09,Valverde,-0.49,Negative,Lacked intensity.,137
+2025-08-09,Valverde,-0.02,Neutral,"Average performance, nothing special.",1226
+2025-08-09,Valverde,0.95,Positive,He dominated the midfield.,682
+2025-08-09,Kroos,0.18,Neutral,Wasn't heavily involved.,1400
+2025-08-09,Camavinga,0.08,Neutral,Just another match.,1259
+2025-08-09,Mendy,-0.07,Neutral,Just another match.,967
+2025-08-09,Lunin,-0.09,Neutral,"Average performance, nothing special.",672
+2025-08-09,Lunin,-0.59,Negative,Looked frustrated.,316
+2025-08-09,Camavinga,-0.75,Negative,Defensively weak today.,1026
+2025-08-10,Modric,-0.51,Negative,Very poor finishing.,396
+2025-08-10,Rüdiger,0.07,Neutral,Wasn't heavily involved.,1522
+2025-08-10,Mendy,-0.3,Neutral,Decent match overall.,1789
+2025-08-10,Kroos,-0.57,Negative,Lacked intensity.,1973
+2025-08-10,Joselu,-0.07,Neutral,Maintained composure.,634
+2025-08-10,Rodrygo,0.07,Neutral,Solid but not spectacular.,1531
+2025-08-10,Mendy,0.11,Neutral,Solid but not spectacular.,877
+2025-08-10,Bellingham,-0.15,Neutral,Could have done a bit better.,925
+2025-08-11,Kroos,-0.41,Negative,Very poor finishing.,1192
+2025-08-11,Joselu,0.61,Positive,Man of the match!,823
+2025-08-11,Modric,0.25,Neutral,Maintained composure.,1247
+2025-08-11,Rüdiger,-0.2,Neutral,Maintained composure.,1950
+2025-08-11,Carvajal,-0.5,Negative,Poor passing accuracy.,377
+2025-08-11,Bellingham,-0.43,Negative,Lacked intensity.,137
+2025-08-11,Vinícius Jr,0.85,Positive,Top-notch skills and control.,1995
+2025-08-11,Camavinga,0.14,Neutral,Wasn't heavily involved.,722
+2025-08-11,Modric,-0.95,Negative,Lacked intensity.,1306
+2025-08-11,Bellingham,-0.14,Neutral,Solid but not spectacular.,1377
+2025-08-11,Brahim Díaz,-0.48,Negative,Too many mistakes.,1184
+2025-08-11,Modric,-0.26,Neutral,Just another match.,586
+2025-08-11,Vinícius Jr,-0.58,Negative,Disappointing form.,1253
+2025-08-11,Tchouaméni,-0.13,Neutral,Solid but not spectacular.,1284
+2025-08-11,Vinícius Jr,0.95,Positive,So consistent and reliable!,1386
+2025-08-11,Nacho,0.56,Positive,So consistent and reliable!,1562
+2025-08-11,Rodrygo,-0.5,Negative,Poor passing accuracy.,1445
+2025-08-11,Vinícius Jr,-0.71,Negative,Poor passing accuracy.,1984
+2025-08-11,Rodrygo,-0.67,Negative,Poor passing accuracy.,281
+2025-08-11,Carvajal,0.63,Positive,Top-notch skills and control.,1194
+2025-08-11,Bellingham,-0.1,Neutral,Just another match.,837
+2025-08-12,Joselu,0.07,Neutral,"Average performance, nothing special.",1121
+2025-08-12,Bellingham,-0.65,Negative,Very poor finishing.,485
+2025-08-12,Mendy,-0.94,Negative,Too many mistakes.,786
+2025-08-12,Nacho,0.44,Positive,Man of the match!,391
+2025-08-12,Kroos,0.06,Neutral,Regular day at the office.,894
+2025-08-12,Vinícius Jr,-0.84,Negative,Too many mistakes.,245
+2025-08-12,Mendy,0.41,Positive,World class display!,491
+2025-08-12,Kroos,-0.21,Neutral,Just another match.,273
+2025-08-12,Modric,-0.33,Negative,Very poor finishing.,1003
+2025-08-12,Bellingham,-0.0,Neutral,Solid but not spectacular.,427
+2025-08-13,Rüdiger,0.12,Neutral,Regular day at the office.,322
+2025-08-13,Lunin,0.83,Positive,So consistent and reliable!,462
+2025-08-13,Camavinga,0.29,Neutral,Played okay today.,826
+2025-08-13,Joselu,-0.42,Negative,Not his best game.,1970
+2025-08-13,Mendy,0.58,Positive,Top-notch skills and control.,1962
+2025-08-13,Nacho,0.2,Neutral,"Average performance, nothing special.",580
+2025-08-13,Rodrygo,-0.5,Negative,Too many mistakes.,267
+2025-08-13,Mendy,0.64,Positive,World class display!,1871
+2025-08-13,Nacho,0.28,Neutral,Just another match.,1842
+2025-08-13,Tchouaméni,0.72,Positive,Brilliant energy and creativity.,1978
+2025-08-13,Lunin,-0.65,Negative,Defensively weak today.,653
+2025-08-13,Brahim Díaz,-0.33,Negative,Defensively weak today.,213
+2025-08-13,Valverde,-0.99,Negative,Lacked intensity.,816
+2025-08-13,Nacho,0.6,Positive,Man of the match!,1205
+2025-08-13,Carvajal,0.81,Positive,Brilliant energy and creativity.,1319
+2025-08-13,Modric,-0.98,Negative,Needs to improve soon.,1960
+2025-08-14,Joselu,-0.0,Neutral,Just another match.,388
+2025-08-14,Camavinga,-0.29,Neutral,Regular day at the office.,1630
+2025-08-14,Brahim Díaz,-0.15,Neutral,Just another match.,1793
+2025-08-14,Brahim Díaz,0.81,Positive,Top-notch skills and control.,1383
+2025-08-14,Lunin,-0.16,Neutral,Kept it simple.,152
+2025-08-14,Rodrygo,-0.05,Neutral,Could have done a bit better.,962
+2025-08-14,Tchouaméni,-0.77,Negative,Lacked intensity.,1144
+2025-08-14,Vinícius Jr,-0.38,Negative,Not his best game.,269
+2025-08-14,Camavinga,0.51,Positive,Unreal dribbling today.,756
+2025-08-14,Rüdiger,-0.89,Negative,Needs to improve soon.,1248
+2025-08-14,Lunin,-0.05,Neutral,"Average performance, nothing special.",1782
+2025-08-14,Kroos,0.24,Neutral,Wasn't heavily involved.,275
+2025-08-14,Joselu,-0.52,Negative,Defensively weak today.,770
+2025-08-14,Rüdiger,0.12,Neutral,Played okay today.,1710
+2025-08-15,Modric,-0.84,Negative,Too many mistakes.,721
+2025-08-15,Bellingham,0.57,Positive,World class display!,958
+2025-08-15,Joselu,-0.47,Negative,Too many mistakes.,308
+2025-08-15,Modric,-0.63,Negative,Not his best game.,1699
+2025-08-15,Mendy,-0.15,Neutral,Played okay today.,661
+2025-08-15,Joselu,0.99,Positive,Pure class!,1192
+2025-08-15,Brahim Díaz,-0.27,Neutral,Solid but not spectacular.,693
+2025-08-15,Camavinga,-0.85,Negative,Lacked intensity.,1738
+2025-08-15,Tchouaméni,0.06,Neutral,Kept it simple.,943
+2025-08-15,Vinícius Jr,0.39,Positive,World class display!,795
+2025-08-15,Valverde,-0.98,Negative,Disappointing form.,1788
+2025-08-15,Lunin,-0.78,Negative,Very poor finishing.,1750
+2025-08-15,Tchouaméni,-0.37,Negative,Bad decision-making throughout.,1725
+2025-08-15,Mendy,0.72,Positive,He dominated the midfield.,475
+2025-08-15,Joselu,-0.65,Negative,Too many mistakes.,347
+2025-08-15,Rodrygo,-0.69,Negative,Needs to improve soon.,1179
+2025-08-15,Rüdiger,-0.86,Negative,Disappointing form.,1525
+2025-08-16,Brahim Díaz,-0.94,Negative,Too many mistakes.,532
+2025-08-16,Tchouaméni,-0.51,Negative,Very poor finishing.,367
+2025-08-16,Camavinga,0.28,Neutral,Played okay today.,1320
+2025-08-16,Valverde,-0.22,Neutral,"Average performance, nothing special.",450
+2025-08-16,Camavinga,-0.72,Negative,Lacked intensity.,1291
+2025-08-16,Camavinga,-0.47,Negative,Poor passing accuracy.,710
+2025-08-16,Rodrygo,-0.45,Negative,Looked frustrated.,1553
+2025-08-16,Camavinga,0.06,Neutral,Kept it simple.,1768
+2025-08-16,Carvajal,-0.05,Neutral,Played okay today.,1122
+2025-08-16,Vinícius Jr,-0.74,Negative,Disappointing form.,1888
+2025-08-16,Rodrygo,0.06,Neutral,Just another match.,731
+2025-08-16,Lunin,0.98,Positive,Unreal dribbling today.,1116
+2025-08-17,Tchouaméni,-0.37,Negative,Disappointing form.,621
+2025-08-17,Modric,-0.91,Negative,Not his best game.,410
+2025-08-17,Bellingham,0.9,Positive,He dominated the midfield.,995
+2025-08-17,Kroos,0.79,Positive,Amazing performance today!,638
+2025-08-17,Bellingham,-0.96,Negative,Needs to improve soon.,205
+2025-08-17,Modric,-0.9,Negative,Poor passing accuracy.,1601
+2025-08-17,Modric,0.75,Positive,World class display!,1824
+2025-08-17,Mendy,-0.69,Negative,Bad decision-making throughout.,233
+2025-08-17,Carvajal,-0.82,Negative,Bad decision-making throughout.,1160
+2025-08-17,Joselu,-0.45,Negative,Needs to improve soon.,425
+2025-08-17,Carvajal,-0.99,Negative,Defensively weak today.,100
+2025-08-17,Rüdiger,0.51,Positive,Another incredible game!,685
+2025-08-18,Nacho,0.61,Positive,He dominated the midfield.,349
+2025-08-18,Rodrygo,0.88,Positive,World class display!,1497
+2025-08-18,Joselu,-0.61,Negative,Not his best game.,580
+2025-08-18,Tchouaméni,0.93,Positive,Top-notch skills and control.,1712
+2025-08-18,Valverde,0.76,Positive,Pure class!,253
+2025-08-18,Rodrygo,-0.66,Negative,Needs to improve soon.,810
+2025-08-18,Rodrygo,0.36,Positive,Pure class!,1854
+2025-08-18,Valverde,-0.98,Negative,Very poor finishing.,1656
+2025-08-18,Joselu,-0.19,Neutral,Played okay today.,309
+2025-08-18,Mendy,-0.51,Negative,Lacked intensity.,1665
+2025-08-18,Vinícius Jr,-0.18,Neutral,Wasn't heavily involved.,267
+2025-08-18,Rüdiger,-0.92,Negative,Poor passing accuracy.,1135
+2025-08-18,Valverde,-0.46,Negative,Needs to improve soon.,669
+2025-08-18,Nacho,0.77,Positive,So consistent and reliable!,1836
+2025-08-18,Camavinga,0.57,Positive,Brilliant energy and creativity.,1067
+2025-08-18,Modric,0.95,Positive,He dominated the midfield.,1904
+2025-08-18,Nacho,-0.98,Negative,Very poor finishing.,515
+2025-08-19,Mendy,0.41,Positive,Amazing performance today!,704
+2025-08-19,Valverde,0.64,Positive,He dominated the midfield.,1257
+2025-08-19,Carvajal,0.19,Neutral,Just another match.,425
+2025-08-19,Modric,0.98,Positive,Another incredible game!,1860
+2025-08-19,Carvajal,-0.29,Neutral,Maintained composure.,1871
+2025-08-19,Bellingham,-0.57,Negative,Not his best game.,918
+2025-08-19,Joselu,-0.74,Negative,Bad decision-making throughout.,1569
+2025-08-19,Valverde,0.56,Positive,Top-notch skills and control.,1177
+2025-08-19,Kroos,-0.92,Negative,Needs to improve soon.,1136
+2025-08-20,Mendy,0.56,Positive,Top-notch skills and control.,931
+2025-08-20,Joselu,0.05,Neutral,Maintained composure.,1685
+2025-08-20,Modric,0.68,Positive,Unreal dribbling today.,226
+2025-08-20,Bellingham,-0.6,Negative,Not his best game.,1302
+2025-08-20,Joselu,0.34,Positive,Pure class!,656
+2025-08-20,Mendy,-0.6,Negative,Needs to improve soon.,1219
+2025-08-20,Rodrygo,-0.81,Negative,Too many mistakes.,977
+2025-08-20,Carvajal,0.74,Positive,Top-notch skills and control.,1971
+2025-08-20,Rodrygo,0.57,Positive,So consistent and reliable!,1017
+2025-08-20,Valverde,-0.79,Negative,Needs to improve soon.,655
+2025-08-20,Valverde,-0.97,Negative,Defensively weak today.,875
+2025-08-21,Modric,-0.43,Negative,Defensively weak today.,1311
+2025-08-21,Joselu,-0.67,Negative,Disappointing form.,1961
+2025-08-21,Rüdiger,0.02,Neutral,"Average performance, nothing special.",474
+2025-08-21,Brahim Díaz,-0.24,Neutral,Maintained composure.,1727
+2025-08-21,Vinícius Jr,0.07,Neutral,Just another match.,938
+2025-08-21,Kroos,-0.74,Negative,Disappointing form.,1198
+2025-08-21,Camavinga,-0.88,Negative,Too many mistakes.,1173
+2025-08-21,Tchouaméni,-0.58,Negative,Disappointing form.,317
+2025-08-21,Valverde,-0.18,Neutral,Wasn't heavily involved.,1145
+2025-08-21,Nacho,0.49,Positive,So consistent and reliable!,1725
+2025-08-21,Rodrygo,0.54,Positive,Unreal dribbling today.,1645
+2025-08-21,Kroos,0.43,Positive,Amazing performance today!,202
+2025-08-21,Kroos,-0.38,Negative,Poor passing accuracy.,355
+2025-08-22,Tchouaméni,0.05,Neutral,Maintained composure.,1497
+2025-08-22,Mendy,0.06,Neutral,Decent match overall.,1740
+2025-08-22,Carvajal,0.49,Positive,Amazing performance today!,914
+2025-08-22,Tchouaméni,0.57,Positive,Top-notch skills and control.,1034
+2025-08-22,Camavinga,-0.03,Neutral,Just another match.,981
+2025-08-22,Joselu,0.0,Neutral,Could have done a bit better.,1335
+2025-08-22,Carvajal,0.49,Positive,Amazing performance today!,913
+2025-08-22,Modric,-0.64,Negative,Looked frustrated.,1507
+2025-08-22,Joselu,0.93,Positive,Another incredible game!,1045
+2025-08-22,Camavinga,-0.05,Neutral,"Average performance, nothing special.",560
+2025-08-22,Tchouaméni,0.04,Neutral,Maintained composure.,1230
+2025-08-22,Rüdiger,-0.7,Negative,Lacked intensity.,1007
+2025-08-22,Modric,-0.55,Negative,Disappointing form.,430
+2025-08-23,Lunin,0.83,Positive,Man of the match!,1558
+2025-08-23,Modric,-0.1,Neutral,Regular day at the office.,1350
+2025-08-23,Modric,-0.28,Neutral,Regular day at the office.,1966
+2025-08-23,Vinícius Jr,-0.68,Negative,Poor passing accuracy.,1599
+2025-08-23,Kroos,0.37,Positive,Brilliant energy and creativity.,869
+2025-08-23,Carvajal,-0.78,Negative,Too many mistakes.,1078
+2025-08-23,Camavinga,0.85,Positive,So consistent and reliable!,1370
+2025-08-23,Valverde,-0.44,Negative,Not his best game.,817
+2025-08-23,Modric,0.62,Positive,So consistent and reliable!,1446
+2025-08-23,Mendy,0.98,Positive,So consistent and reliable!,1227
+2025-08-24,Brahim Díaz,0.51,Positive,Top-notch skills and control.,206
+2025-08-24,Carvajal,0.14,Neutral,Maintained composure.,1024
+2025-08-24,Camavinga,0.92,Positive,Amazing performance today!,163
+2025-08-24,Carvajal,-0.2,Neutral,Wasn't heavily involved.,269
+2025-08-24,Modric,0.43,Positive,World class display!,1679
+2025-08-24,Carvajal,0.07,Neutral,Wasn't heavily involved.,971
+2025-08-24,Tchouaméni,0.36,Positive,He dominated the midfield.,667
+2025-08-24,Tchouaméni,0.2,Neutral,Maintained composure.,227
+2025-08-24,Vinícius Jr,0.43,Positive,Pure class!,716
+2025-08-24,Kroos,-0.93,Negative,Looked frustrated.,1627
+2025-08-24,Joselu,-0.66,Negative,Looked frustrated.,873
+2025-08-24,Nacho,-0.75,Negative,Lacked intensity.,635
+2025-08-24,Mendy,-0.9,Negative,Disappointing form.,1061
+2025-08-25,Mendy,0.33,Positive,Amazing performance today!,1262
+2025-08-25,Rüdiger,0.89,Positive,Another incredible game!,874
+2025-08-25,Mendy,-0.61,Negative,Poor passing accuracy.,168
+2025-08-25,Bellingham,0.69,Positive,Another incredible game!,1066
+2025-08-25,Nacho,-0.55,Negative,Lacked intensity.,1413
+2025-08-25,Vinícius Jr,-1.0,Negative,Lacked intensity.,410
+2025-08-25,Carvajal,-0.86,Negative,Too many mistakes.,1191
+2025-08-25,Lunin,-0.63,Negative,Lacked intensity.,892
+2025-08-25,Tchouaméni,0.73,Positive,World class display!,450
+2025-08-25,Nacho,-1.0,Negative,Lacked intensity.,1426
+2025-08-25,Kroos,-0.94,Negative,Looked frustrated.,1880
+2025-08-25,Rüdiger,0.39,Positive,Brilliant energy and creativity.,1014
+2025-08-25,Kroos,0.55,Positive,Top-notch skills and control.,1556
+2025-08-25,Kroos,0.7,Positive,Another incredible game!,1459
+2025-08-25,Kroos,0.89,Positive,Top-notch skills and control.,596
+2025-08-25,Brahim Díaz,-0.83,Negative,Defensively weak today.,707
+2025-08-25,Carvajal,0.85,Positive,He dominated the midfield.,1400
+2025-08-26,Nacho,0.4,Positive,So consistent and reliable!,282
+2025-08-26,Brahim Díaz,-0.98,Negative,Lacked intensity.,374
+2025-08-26,Mendy,-0.81,Negative,Bad decision-making throughout.,1501
+2025-08-26,Nacho,0.31,Positive,Top-notch skills and control.,1985
+2025-08-26,Tchouaméni,0.14,Neutral,Solid but not spectacular.,230
+2025-08-26,Carvajal,-0.43,Negative,Bad decision-making throughout.,142
+2025-08-26,Camavinga,-0.66,Negative,Lacked intensity.,928
+2025-08-26,Lunin,-0.15,Neutral,Decent match overall.,1139
+2025-08-26,Rüdiger,0.72,Positive,Unreal dribbling today.,1882
+2025-08-26,Joselu,0.88,Positive,World class display!,1931
+2025-08-26,Bellingham,0.11,Neutral,Solid but not spectacular.,1969
+2025-08-26,Modric,0.28,Neutral,Played okay today.,622
+2025-08-26,Rodrygo,-0.96,Negative,Lacked intensity.,1984
+2025-08-26,Modric,-0.89,Negative,Defensively weak today.,1250
+2025-08-27,Valverde,-0.35,Negative,Lacked intensity.,1877
+2025-08-27,Rüdiger,0.36,Positive,Amazing performance today!,1352
+2025-08-27,Modric,0.99,Positive,World class display!,1159
+2025-08-27,Rüdiger,-0.65,Negative,Bad decision-making throughout.,719
+2025-08-27,Rodrygo,0.52,Positive,Pure class!,1435
+2025-08-27,Lunin,-0.33,Negative,Looked frustrated.,681
+2025-08-27,Camavinga,-0.06,Neutral,Played okay today.,879
+2025-08-27,Rodrygo,-0.45,Negative,Needs to improve soon.,1530
+2025-08-27,Vinícius Jr,-0.73,Negative,Not his best game.,890
+2025-08-27,Modric,-0.95,Negative,Looked frustrated.,710
+2025-08-27,Mendy,-0.02,Neutral,Solid but not spectacular.,1249
+2025-08-28,Valverde,-0.29,Neutral,Played okay today.,1984
+2025-08-28,Modric,0.32,Positive,He dominated the midfield.,721
+2025-08-28,Kroos,-0.86,Negative,Defensively weak today.,664
+2025-08-28,Valverde,-0.69,Negative,Defensively weak today.,1842
+2025-08-28,Tchouaméni,-0.78,Negative,Too many mistakes.,1501
+2025-08-28,Modric,0.25,Neutral,Played okay today.,883
+2025-08-28,Modric,-0.32,Negative,Not his best game.,1578
+2025-08-28,Nacho,0.26,Neutral,"Average performance, nothing special.",566
+2025-08-28,Nacho,-0.99,Negative,Not his best game.,1194
+2025-08-28,Lunin,0.59,Positive,Man of the match!,1018
+2025-08-28,Tchouaméni,0.29,Neutral,Kept it simple.,1391
+2025-08-28,Lunin,0.56,Positive,Unreal dribbling today.,1383
+2025-08-28,Kroos,0.3,Neutral,Could have done a bit better.,1627
+2025-08-28,Nacho,-0.86,Negative,Defensively weak today.,558
+2025-08-28,Camavinga,0.37,Positive,Unreal dribbling today.,1851
+2025-08-28,Joselu,0.3,Neutral,Regular day at the office.,558
+2025-08-28,Carvajal,0.66,Positive,Another incredible game!,417
+2025-08-29,Mendy,0.53,Positive,Brilliant energy and creativity.,1861
+2025-08-29,Kroos,0.66,Positive,Amazing performance today!,531
+2025-08-29,Modric,0.84,Positive,Another incredible game!,1537
+2025-08-29,Carvajal,0.53,Positive,Another incredible game!,173
+2025-08-29,Carvajal,0.31,Positive,So consistent and reliable!,1841
+2025-08-29,Mendy,-0.01,Neutral,Just another match.,657
+2025-08-29,Camavinga,0.55,Positive,Pure class!,1863
+2025-08-29,Joselu,-0.11,Neutral,Wasn't heavily involved.,377
+2025-08-29,Tchouaméni,-0.47,Negative,Needs to improve soon.,454
+2025-08-29,Nacho,0.65,Positive,Unreal dribbling today.,351
+2025-08-29,Nacho,-0.7,Negative,Defensively weak today.,1170
+2025-08-30,Rüdiger,-0.4,Negative,Lacked intensity.,215
+2025-08-30,Rüdiger,0.77,Positive,So consistent and reliable!,109
+2025-08-30,Lunin,0.07,Neutral,Regular day at the office.,1260
+2025-08-30,Valverde,-0.81,Negative,Lacked intensity.,1216
+2025-08-30,Mendy,-0.3,Neutral,Decent match overall.,515
+2025-08-30,Vinícius Jr,-0.47,Negative,Disappointing form.,1189
+2025-08-30,Valverde,0.55,Positive,Brilliant energy and creativity.,351
+2025-08-30,Bellingham,0.01,Neutral,Kept it simple.,806
+2025-08-30,Tchouaméni,-0.08,Neutral,"Average performance, nothing special.",1322
+2025-08-30,Valverde,-0.44,Negative,Disappointing form.,151
+2025-08-30,Tchouaméni,-0.76,Negative,Too many mistakes.,1117
+2025-08-31,Tchouaméni,0.39,Positive,Pure class!,1321
+2025-08-31,Modric,-0.41,Negative,Disappointing form.,1823
+2025-08-31,Nacho,0.69,Positive,Another incredible game!,335
+2025-08-31,Bellingham,-0.23,Neutral,Could have done a bit better.,816
+2025-08-31,Valverde,0.28,Neutral,Regular day at the office.,355
+2025-08-31,Camavinga,0.1,Neutral,Solid but not spectacular.,112
+2025-08-31,Kroos,0.65,Positive,So consistent and reliable!,680
+2025-08-31,Brahim Díaz,-0.43,Negative,Lacked intensity.,592
+2025-08-31,Vinícius Jr,0.25,Neutral,Kept it simple.,354
+2025-08-31,Vinícius Jr,-0.12,Neutral,Regular day at the office.,1191
+2025-08-31,Mendy,-0.44,Negative,Looked frustrated.,1793
+2025-09-01,Nacho,0.47,Positive,Another incredible game!,930
+2025-09-01,Camavinga,0.71,Positive,World class display!,1201
+2025-09-01,Joselu,0.23,Neutral,Regular day at the office.,1273
+2025-09-01,Lunin,0.58,Positive,Man of the match!,878
+2025-09-01,Tchouaméni,0.69,Positive,So consistent and reliable!,1912
+2025-09-01,Carvajal,0.34,Positive,Amazing performance today!,1658
+2025-09-01,Carvajal,0.56,Positive,Another incredible game!,1199
+2025-09-01,Carvajal,0.4,Positive,Pure class!,1026
+2025-09-01,Lunin,-0.34,Negative,Needs to improve soon.,1430
+2025-09-01,Brahim Díaz,0.34,Positive,So consistent and reliable!,1637
+2025-09-01,Camavinga,0.75,Positive,Another incredible game!,967
+2025-09-02,Vinícius Jr,0.26,Neutral,Maintained composure.,1935
+2025-09-02,Carvajal,0.12,Neutral,"Average performance, nothing special.",1985
+2025-09-02,Joselu,-0.88,Negative,Looked frustrated.,1007
+2025-09-02,Lunin,-0.89,Negative,Bad decision-making throughout.,1072
+2025-09-02,Nacho,0.42,Positive,Pure class!,1391
+2025-09-02,Rodrygo,-0.47,Negative,Lacked intensity.,1031
+2025-09-02,Carvajal,0.61,Positive,He dominated the midfield.,1478
+2025-09-02,Nacho,0.69,Positive,He dominated the midfield.,1610
+2025-09-02,Bellingham,-0.3,Neutral,Could have done a bit better.,1774
+2025-09-02,Tchouaméni,0.16,Neutral,Could have done a bit better.,1236
+2025-09-02,Camavinga,0.31,Positive,He dominated the midfield.,1643
+2025-09-02,Mendy,-0.35,Negative,Disappointing form.,295
+2025-09-02,Rodrygo,0.27,Neutral,Solid but not spectacular.,1973
+2025-09-03,Nacho,0.31,Positive,Top-notch skills and control.,1794
+2025-09-03,Kroos,0.31,Positive,World class display!,1902
+2025-09-03,Tchouaméni,-0.78,Negative,Lacked intensity.,1105
+2025-09-03,Bellingham,-0.89,Negative,Looked frustrated.,1474
+2025-09-03,Carvajal,0.83,Positive,Unreal dribbling today.,846
+2025-09-03,Rodrygo,0.31,Positive,Amazing performance today!,727
+2025-09-03,Valverde,0.03,Neutral,Wasn't heavily involved.,727
+2025-09-03,Kroos,-0.83,Negative,Disappointing form.,947
+2025-09-03,Camavinga,0.57,Positive,World class display!,974
+2025-09-03,Lunin,-0.52,Negative,Defensively weak today.,109
+2025-09-03,Mendy,-0.54,Negative,Bad decision-making throughout.,1224
+2025-09-04,Vinícius Jr,0.0,Neutral,Solid but not spectacular.,1695
+2025-09-04,Camavinga,0.63,Positive,Brilliant energy and creativity.,784
+2025-09-04,Rodrygo,-0.08,Neutral,"Average performance, nothing special.",1761
+2025-09-04,Mendy,0.53,Positive,Amazing performance today!,1537
+2025-09-04,Camavinga,-0.89,Negative,Needs to improve soon.,176
+2025-09-04,Mendy,0.73,Positive,World class display!,1630
+2025-09-04,Modric,0.66,Positive,He dominated the midfield.,1094
+2025-09-04,Camavinga,-0.72,Negative,Looked frustrated.,1614
+2025-09-04,Tchouaméni,0.66,Positive,Top-notch skills and control.,904
+2025-09-04,Camavinga,-0.47,Negative,Defensively weak today.,1573
+2025-09-05,Vinícius Jr,0.8,Positive,Unreal dribbling today.,1054
+2025-09-05,Vinícius Jr,0.02,Neutral,"Average performance, nothing special.",426
+2025-09-05,Mendy,-0.3,Neutral,Maintained composure.,1366
+2025-09-05,Vinícius Jr,-0.64,Negative,Defensively weak today.,1686
+2025-09-05,Joselu,0.77,Positive,Top-notch skills and control.,265
+2025-09-05,Camavinga,-0.72,Negative,Defensively weak today.,1583
+2025-09-05,Kroos,-0.3,Neutral,Could have done a bit better.,1746
+2025-09-05,Kroos,-0.04,Neutral,Decent match overall.,1145
+2025-09-05,Vinícius Jr,0.78,Positive,Brilliant energy and creativity.,1653
+2025-09-06,Mendy,0.43,Positive,Amazing performance today!,760
+2025-09-06,Rüdiger,0.52,Positive,So consistent and reliable!,887
+2025-09-06,Rüdiger,-0.4,Negative,Looked frustrated.,167
+2025-09-06,Kroos,-0.06,Neutral,Could have done a bit better.,422
+2025-09-06,Mendy,0.89,Positive,So consistent and reliable!,1863
+2025-09-06,Camavinga,0.16,Neutral,"Average performance, nothing special.",786
+2025-09-06,Tchouaméni,0.06,Neutral,Maintained composure.,972
+2025-09-06,Brahim Díaz,0.25,Neutral,Maintained composure.,1715
+2025-09-06,Valverde,0.88,Positive,So consistent and reliable!,518
+2025-09-06,Rüdiger,0.95,Positive,Another incredible game!,1026
+2025-09-06,Kroos,0.58,Positive,Top-notch skills and control.,322
+2025-09-06,Modric,-0.97,Negative,Poor passing accuracy.,992
+2025-09-06,Bellingham,0.12,Neutral,Solid but not spectacular.,1030
+2025-09-06,Lunin,0.86,Positive,World class display!,991
+2025-09-06,Brahim Díaz,0.77,Positive,Amazing performance today!,874
+2025-09-06,Valverde,-0.67,Negative,Too many mistakes.,815
+2025-09-06,Joselu,-0.82,Negative,Lacked intensity.,109
+2025-09-06,Carvajal,-0.94,Negative,Lacked intensity.,861
+2025-09-06,Rodrygo,-0.31,Negative,Lacked intensity.,552
+2025-09-06,Rodrygo,-0.43,Negative,Bad decision-making throughout.,1163
+2025-09-06,Mendy,-0.65,Negative,Bad decision-making throughout.,300
+2025-09-06,Mendy,-0.89,Negative,Looked frustrated.,1275
+2025-09-07,Nacho,-0.94,Negative,Bad decision-making throughout.,945
+2025-09-07,Modric,0.5,Positive,Brilliant energy and creativity.,1110
+2025-09-07,Bellingham,-0.65,Negative,Not his best game.,978
+2025-09-07,Modric,0.71,Positive,Top-notch skills and control.,1953
+2025-09-07,Modric,-0.14,Neutral,Solid but not spectacular.,1691
+2025-09-07,Joselu,-0.42,Negative,Bad decision-making throughout.,542
+2025-09-07,Modric,-0.05,Neutral,Just another match.,194
+2025-09-07,Rüdiger,0.64,Positive,He dominated the midfield.,1170
+2025-09-07,Mendy,0.09,Neutral,Solid but not spectacular.,1550
+2025-09-07,Joselu,0.84,Positive,He dominated the midfield.,273
+2025-09-07,Bellingham,0.41,Positive,Man of the match!,1754
+2025-09-08,Valverde,0.42,Positive,Brilliant energy and creativity.,385
+2025-09-08,Bellingham,-0.31,Negative,Looked frustrated.,1080
+2025-09-08,Kroos,-0.08,Neutral,Kept it simple.,818
+2025-09-08,Modric,-0.98,Negative,Very poor finishing.,1985
+2025-09-08,Modric,-0.45,Negative,Lacked intensity.,1690
+2025-09-08,Kroos,-0.24,Neutral,Played okay today.,1186
+2025-09-08,Kroos,-0.51,Negative,Needs to improve soon.,1637
+2025-09-08,Rodrygo,0.73,Positive,So consistent and reliable!,920
+2025-09-08,Valverde,-0.67,Negative,Very poor finishing.,344
+2025-09-08,Mendy,-0.35,Negative,Poor passing accuracy.,162
+2025-09-08,Camavinga,0.16,Neutral,Could have done a bit better.,1095
+2025-09-08,Brahim Díaz,0.77,Positive,Amazing performance today!,1926
+2025-09-09,Carvajal,-0.34,Negative,Needs to improve soon.,1604
+2025-09-09,Vinícius Jr,-0.12,Neutral,Regular day at the office.,1585
+2025-09-09,Vinícius Jr,0.17,Neutral,Maintained composure.,1436
+2025-09-09,Modric,-0.13,Neutral,Wasn't heavily involved.,247
+2025-09-09,Nacho,0.09,Neutral,Played okay today.,661
+2025-09-09,Lunin,-0.36,Negative,Poor passing accuracy.,331
+2025-09-09,Rodrygo,0.74,Positive,Brilliant energy and creativity.,817
+2025-09-09,Vinícius Jr,0.33,Positive,So consistent and reliable!,732
+2025-09-09,Camavinga,0.47,Positive,Unreal dribbling today.,1271
+2025-09-09,Lunin,0.3,Neutral,Regular day at the office.,228
+2025-09-09,Rodrygo,0.37,Positive,World class display!,1707
+2025-09-09,Lunin,0.2,Neutral,Solid but not spectacular.,1703
+2025-09-10,Nacho,-0.13,Neutral,Just another match.,1685
+2025-09-10,Camavinga,0.59,Positive,Amazing performance today!,960
+2025-09-10,Nacho,-0.27,Neutral,Played okay today.,361
+2025-09-10,Nacho,0.14,Neutral,Just another match.,372
+2025-09-10,Carvajal,0.89,Positive,Amazing performance today!,1255
+2025-09-10,Carvajal,0.31,Positive,He dominated the midfield.,151
+2025-09-10,Modric,-0.41,Negative,Looked frustrated.,528
+2025-09-10,Joselu,-0.36,Negative,Bad decision-making throughout.,803
+2025-09-10,Camavinga,0.47,Positive,Another incredible game!,1213
+2025-09-10,Rüdiger,-0.33,Negative,Not his best game.,1573
+2025-09-10,Brahim Díaz,-0.93,Negative,Very poor finishing.,416
+2025-09-10,Bellingham,0.9,Positive,Brilliant energy and creativity.,246
+2025-09-10,Lunin,-0.39,Negative,Needs to improve soon.,1085
+2025-09-10,Brahim Díaz,-0.93,Negative,Looked frustrated.,799
+2025-09-10,Nacho,-0.51,Negative,Needs to improve soon.,1388
+2025-09-10,Joselu,0.74,Positive,Man of the match!,112
+2025-09-11,Rüdiger,0.33,Positive,Unreal dribbling today.,499
+2025-09-11,Rüdiger,-0.34,Negative,Very poor finishing.,1449
+2025-09-11,Vinícius Jr,0.03,Neutral,Played okay today.,1459
+2025-09-11,Rüdiger,0.23,Neutral,Kept it simple.,374
+2025-09-11,Valverde,0.59,Positive,Top-notch skills and control.,522
+2025-09-11,Lunin,0.27,Neutral,Just another match.,1879
+2025-09-11,Vinícius Jr,0.42,Positive,Man of the match!,961
+2025-09-11,Carvajal,-0.32,Negative,Needs to improve soon.,1941
+2025-09-11,Nacho,0.23,Neutral,Kept it simple.,208
+2025-09-11,Joselu,-0.3,Neutral,Decent match overall.,1129
+2025-09-11,Mendy,0.72,Positive,Unreal dribbling today.,215
+2025-09-12,Modric,0.6,Positive,Unreal dribbling today.,126
+2025-09-12,Valverde,0.44,Positive,Pure class!,1109
+2025-09-12,Modric,0.1,Neutral,Wasn't heavily involved.,641
+2025-09-12,Kroos,-0.07,Neutral,Could have done a bit better.,1814
+2025-09-12,Joselu,0.51,Positive,Amazing performance today!,297
+2025-09-13,Bellingham,-0.13,Neutral,Decent match overall.,152
+2025-09-13,Brahim Díaz,0.91,Positive,Man of the match!,1881
+2025-09-13,Valverde,-0.17,Neutral,"Average performance, nothing special.",197
+2025-09-13,Modric,0.18,Neutral,Solid but not spectacular.,1048
+2025-09-13,Brahim Díaz,-0.51,Negative,Very poor finishing.,329
+2025-09-13,Vinícius Jr,0.91,Positive,He dominated the midfield.,452
+2025-09-13,Tchouaméni,-0.59,Negative,Very poor finishing.,799
+2025-09-13,Kroos,0.42,Positive,So consistent and reliable!,449
+2025-09-13,Joselu,0.12,Neutral,Decent match overall.,786
+2025-09-13,Nacho,-0.55,Negative,Very poor finishing.,784
+2025-09-13,Camavinga,-0.86,Negative,Too many mistakes.,371
+2025-09-13,Valverde,-0.1,Neutral,Decent match overall.,1238
+2025-09-13,Modric,-0.43,Negative,Needs to improve soon.,403
+2025-09-13,Carvajal,-0.99,Negative,Too many mistakes.,1304
+2025-09-13,Kroos,0.06,Neutral,Decent match overall.,343
+2025-09-14,Lunin,0.9,Positive,Man of the match!,1304
+2025-09-14,Bellingham,-0.9,Negative,Not his best game.,652
+2025-09-14,Tchouaméni,-0.6,Negative,Looked frustrated.,1079
+2025-09-14,Nacho,0.78,Positive,Top-notch skills and control.,384
+2025-09-14,Lunin,0.72,Positive,Pure class!,1913
+2025-09-14,Modric,-0.65,Negative,Too many mistakes.,1726
+2025-09-14,Camavinga,-0.88,Negative,Defensively weak today.,1102
+2025-09-14,Bellingham,0.66,Positive,Pure class!,261
+2025-09-14,Modric,-0.46,Negative,Very poor finishing.,1833
+2025-09-14,Lunin,0.32,Positive,Amazing performance today!,628
+2025-09-14,Tchouaméni,-0.26,Neutral,Played okay today.,944
+2025-09-14,Modric,0.69,Positive,Man of the match!,497
+2025-09-14,Bellingham,-0.75,Negative,Poor passing accuracy.,1130
+2025-09-14,Rodrygo,-0.95,Negative,Disappointing form.,930
+2025-09-14,Valverde,-0.95,Negative,Not his best game.,361
+2025-09-14,Mendy,0.3,Neutral,Maintained composure.,556
+2025-09-14,Valverde,0.08,Neutral,Maintained composure.,1112
+2025-09-14,Nacho,0.15,Neutral,Could have done a bit better.,486
+2025-09-14,Mendy,0.33,Positive,Unreal dribbling today.,1418
+2025-09-15,Carvajal,0.13,Neutral,Solid but not spectacular.,714
+2025-09-15,Rüdiger,0.57,Positive,Brilliant energy and creativity.,1639
+2025-09-15,Mendy,-0.72,Negative,Disappointing form.,210
+2025-09-15,Mendy,-0.5,Negative,Poor passing accuracy.,114
+2025-09-15,Lunin,0.27,Neutral,Regular day at the office.,1066
+2025-09-15,Joselu,-0.74,Negative,Defensively weak today.,1778
+2025-09-15,Lunin,-0.72,Negative,Bad decision-making throughout.,265
+2025-09-15,Carvajal,-0.09,Neutral,Played okay today.,442
+2025-09-15,Bellingham,-0.19,Neutral,Maintained composure.,1552
+2025-09-15,Tchouaméni,0.54,Positive,So consistent and reliable!,718
+2025-09-15,Bellingham,0.17,Neutral,"Average performance, nothing special.",179
+2025-09-15,Tchouaméni,-0.2,Neutral,Maintained composure.,1829
+2025-09-15,Mendy,0.72,Positive,Pure class!,1143
+2025-09-15,Rodrygo,0.63,Positive,World class display!,972
+2025-09-15,Rodrygo,-0.57,Negative,Poor passing accuracy.,1070
+2025-09-16,Carvajal,0.81,Positive,World class display!,385
+2025-09-16,Kroos,-0.85,Negative,Lacked intensity.,1348
+2025-09-16,Kroos,0.87,Positive,Top-notch skills and control.,396
+2025-09-16,Tchouaméni,-0.44,Negative,Lacked intensity.,1111
+2025-09-16,Rüdiger,-0.09,Neutral,Maintained composure.,1259
+2025-09-16,Camavinga,0.83,Positive,So consistent and reliable!,258
+2025-09-16,Rodrygo,-0.45,Negative,Very poor finishing.,128
+2025-09-16,Valverde,-0.05,Neutral,Just another match.,1320
+2025-09-16,Rodrygo,0.69,Positive,World class display!,373
+2025-09-16,Modric,-0.13,Neutral,Wasn't heavily involved.,747
+2025-09-16,Mendy,-0.72,Negative,Bad decision-making throughout.,965
+2025-09-16,Modric,0.41,Positive,Another incredible game!,359
+2025-09-16,Bellingham,0.46,Positive,Top-notch skills and control.,1119
+2025-09-16,Bellingham,0.27,Neutral,Wasn't heavily involved.,1480
+2025-09-17,Bellingham,0.96,Positive,He dominated the midfield.,1905
+2025-09-17,Lunin,-0.0,Neutral,Could have done a bit better.,783
+2025-09-17,Joselu,0.2,Neutral,Decent match overall.,1316
+2025-09-17,Rüdiger,0.87,Positive,Man of the match!,1459
+2025-09-17,Camavinga,0.55,Positive,Another incredible game!,793
+2025-09-17,Vinícius Jr,0.68,Positive,Unreal dribbling today.,766
+2025-09-17,Modric,-0.03,Neutral,Could have done a bit better.,1233
+2025-09-17,Rüdiger,-0.78,Negative,Looked frustrated.,301
+2025-09-17,Bellingham,-0.86,Negative,Bad decision-making throughout.,1674
+2025-09-17,Mendy,0.45,Positive,He dominated the midfield.,1082
+2025-09-17,Vinícius Jr,0.67,Positive,Amazing performance today!,1131
+2025-09-17,Camavinga,0.34,Positive,He dominated the midfield.,1489
+2025-09-17,Rodrygo,0.16,Neutral,Just another match.,1652
+2025-09-17,Bellingham,0.79,Positive,Pure class!,229
+2025-09-17,Joselu,-0.41,Negative,Poor passing accuracy.,303
+2025-09-17,Mendy,0.48,Positive,World class display!,564
+2025-09-17,Lunin,-0.39,Negative,Lacked intensity.,810
+2025-09-17,Kroos,-0.37,Negative,Defensively weak today.,1406
+2025-09-17,Tchouaméni,-0.41,Negative,Too many mistakes.,633
+2025-09-18,Tchouaméni,-0.77,Negative,Needs to improve soon.,1009
+2025-09-18,Brahim Díaz,-0.26,Neutral,Wasn't heavily involved.,782
+2025-09-18,Tchouaméni,-0.79,Negative,Looked frustrated.,215
+2025-09-18,Carvajal,-0.22,Neutral,Just another match.,1333
+2025-09-18,Rüdiger,0.92,Positive,Amazing performance today!,627
+2025-09-18,Kroos,-0.16,Neutral,Just another match.,137
+2025-09-18,Kroos,-0.19,Neutral,Maintained composure.,126
+2025-09-18,Kroos,0.68,Positive,World class display!,174
+2025-09-18,Modric,-0.82,Negative,Very poor finishing.,204
+2025-09-18,Modric,0.64,Positive,Man of the match!,1820
+2025-09-18,Mendy,0.58,Positive,Man of the match!,356
+2025-09-18,Rodrygo,-0.63,Negative,Defensively weak today.,1181
+2025-09-18,Valverde,-0.75,Negative,Poor passing accuracy.,1883
+2025-09-18,Nacho,-0.63,Negative,Poor passing accuracy.,709
+2025-09-19,Carvajal,-0.58,Negative,Bad decision-making throughout.,1912
+2025-09-19,Camavinga,0.63,Positive,Man of the match!,1143
+2025-09-19,Nacho,-0.09,Neutral,Regular day at the office.,1975
+2025-09-19,Joselu,0.27,Neutral,Decent match overall.,619
+2025-09-19,Valverde,-0.72,Negative,Lacked intensity.,1015
+2025-09-19,Rodrygo,-0.89,Negative,Defensively weak today.,1668
+2025-09-19,Camavinga,0.56,Positive,Pure class!,176
+2025-09-19,Rüdiger,0.63,Positive,Pure class!,994
+2025-09-19,Camavinga,0.42,Positive,He dominated the midfield.,1519
+2025-09-19,Mendy,0.2,Neutral,Just another match.,182
+2025-09-19,Carvajal,0.03,Neutral,Kept it simple.,1086
+2025-09-20,Kroos,0.86,Positive,So consistent and reliable!,782
+2025-09-20,Kroos,-0.29,Neutral,Solid but not spectacular.,1429
+2025-09-20,Camavinga,-0.76,Negative,Needs to improve soon.,833
+2025-09-20,Rodrygo,-0.97,Negative,Not his best game.,1315
+2025-09-20,Modric,-0.07,Neutral,Regular day at the office.,806
+2025-09-20,Tchouaméni,0.85,Positive,World class display!,828
+2025-09-20,Tchouaméni,0.85,Positive,So consistent and reliable!,1188
+2025-09-20,Camavinga,-0.98,Negative,Disappointing form.,1315
+2025-09-20,Brahim Díaz,-0.95,Negative,Poor passing accuracy.,946
+2025-09-20,Mendy,0.35,Positive,World class display!,1290
+2025-09-21,Rüdiger,-0.55,Negative,Very poor finishing.,1182
+2025-09-21,Vinícius Jr,-0.94,Negative,Very poor finishing.,1836
+2025-09-21,Carvajal,0.03,Neutral,Just another match.,1593
+2025-09-21,Rüdiger,0.06,Neutral,Maintained composure.,459
+2025-09-21,Rodrygo,0.85,Positive,Pure class!,1768
+2025-09-21,Bellingham,-0.81,Negative,Looked frustrated.,509
+2025-09-21,Joselu,-0.38,Negative,Too many mistakes.,303
+2025-09-21,Vinícius Jr,-0.72,Negative,Bad decision-making throughout.,1783
+2025-09-21,Lunin,0.34,Positive,Unreal dribbling today.,1071
+2025-09-21,Rodrygo,0.99,Positive,He dominated the midfield.,1375
+2025-09-21,Mendy,-0.68,Negative,Too many mistakes.,1864
+2025-09-22,Valverde,-0.38,Negative,Poor passing accuracy.,342
+2025-09-22,Lunin,-0.92,Negative,Very poor finishing.,1801
+2025-09-22,Rüdiger,0.06,Neutral,Could have done a bit better.,1227
+2025-09-22,Brahim Díaz,0.83,Positive,Amazing performance today!,1090
+2025-09-22,Nacho,-0.36,Negative,Lacked intensity.,760
+2025-09-22,Lunin,0.68,Positive,So consistent and reliable!,748
+2025-09-22,Nacho,0.65,Positive,So consistent and reliable!,1806
+2025-09-22,Vinícius Jr,-0.25,Neutral,Wasn't heavily involved.,883
+2025-09-22,Camavinga,-0.09,Neutral,Could have done a bit better.,592
+2025-09-22,Mendy,0.31,Positive,Unreal dribbling today.,923
+2025-09-22,Kroos,0.51,Positive,Brilliant energy and creativity.,1454
+2025-09-22,Valverde,-0.91,Negative,Not his best game.,1085
+2025-09-22,Joselu,0.1,Neutral,Just another match.,1772
+2025-09-22,Rodrygo,0.99,Positive,World class display!,1562
+2025-09-22,Kroos,-0.13,Neutral,Maintained composure.,1438
+2025-09-23,Valverde,-0.65,Negative,Not his best game.,1584
+2025-09-23,Rodrygo,-0.67,Negative,Needs to improve soon.,322
+2025-09-23,Tchouaméni,0.84,Positive,Amazing performance today!,1075
+2025-09-23,Kroos,0.39,Positive,Man of the match!,1570
+2025-09-23,Lunin,-0.42,Negative,Disappointing form.,1696
+2025-09-23,Valverde,-0.1,Neutral,Played okay today.,1724
+2025-09-23,Mendy,0.97,Positive,Top-notch skills and control.,154
+2025-09-23,Rodrygo,0.18,Neutral,Could have done a bit better.,1528
+2025-09-23,Bellingham,0.94,Positive,Unreal dribbling today.,1295
+2025-09-23,Joselu,-0.88,Negative,Too many mistakes.,688
+2025-09-23,Vinícius Jr,-0.29,Neutral,Just another match.,382
+2025-09-23,Lunin,-0.12,Neutral,Wasn't heavily involved.,395
+2025-09-23,Kroos,-0.14,Neutral,Played okay today.,226
+2025-09-23,Brahim Díaz,-0.6,Negative,Lacked intensity.,687
+2025-09-24,Brahim Díaz,0.53,Positive,He dominated the midfield.,582
+2025-09-24,Carvajal,0.07,Neutral,Kept it simple.,1935
+2025-09-24,Nacho,0.93,Positive,Unreal dribbling today.,1871
+2025-09-24,Lunin,-0.6,Negative,Defensively weak today.,1415
+2025-09-24,Valverde,-0.17,Neutral,Wasn't heavily involved.,1118
+2025-09-24,Vinícius Jr,0.31,Positive,Pure class!,778
+2025-09-24,Vinícius Jr,-0.22,Neutral,Regular day at the office.,1613
+2025-09-24,Lunin,0.11,Neutral,"Average performance, nothing special.",802
+2025-09-25,Nacho,0.98,Positive,Top-notch skills and control.,1894
+2025-09-25,Carvajal,0.21,Neutral,Maintained composure.,1546
+2025-09-25,Camavinga,0.95,Positive,So consistent and reliable!,637
+2025-09-25,Tchouaméni,-0.38,Negative,Bad decision-making throughout.,1890
+2025-09-25,Bellingham,0.79,Positive,Another incredible game!,1966
+2025-09-25,Modric,-0.83,Negative,Lacked intensity.,328
+2025-09-25,Vinícius Jr,-0.09,Neutral,Decent match overall.,1580
+2025-09-25,Brahim Díaz,-0.42,Negative,Very poor finishing.,1882
+2025-09-25,Mendy,-0.16,Neutral,Solid but not spectacular.,843
+2025-09-25,Rodrygo,-0.06,Neutral,Just another match.,1078
+2025-09-25,Bellingham,-0.34,Negative,Bad decision-making throughout.,1429
+2025-09-25,Brahim Díaz,0.94,Positive,Pure class!,1529
+2025-09-25,Rodrygo,-0.13,Neutral,"Average performance, nothing special.",1356
+2025-09-25,Brahim Díaz,0.69,Positive,So consistent and reliable!,1076
+2025-09-25,Lunin,-0.64,Negative,Defensively weak today.,292
+2025-09-26,Camavinga,0.84,Positive,Another incredible game!,1453
+2025-09-26,Modric,0.18,Neutral,"Average performance, nothing special.",1514
+2025-09-26,Carvajal,-0.22,Neutral,Just another match.,1905
+2025-09-26,Joselu,-0.51,Negative,Looked frustrated.,755
+2025-09-26,Valverde,0.72,Positive,Another incredible game!,1300
+2025-09-26,Valverde,-0.19,Neutral,Wasn't heavily involved.,1594
+2025-09-26,Kroos,-0.61,Negative,Needs to improve soon.,1070
+2025-09-26,Rodrygo,0.1,Neutral,Kept it simple.,1777
+2025-09-26,Modric,-0.95,Negative,Looked frustrated.,1547
+2025-09-26,Joselu,-0.52,Negative,Needs to improve soon.,330
+2025-09-26,Mendy,-0.27,Neutral,Kept it simple.,1532
+2025-09-26,Kroos,0.38,Positive,Amazing performance today!,1081
+2025-09-26,Vinícius Jr,-0.3,Neutral,Just another match.,1415
+2025-09-27,Vinícius Jr,-0.95,Negative,Lacked intensity.,204
+2025-09-27,Lunin,0.67,Positive,He dominated the midfield.,1236
+2025-09-27,Kroos,0.24,Neutral,Maintained composure.,1024
+2025-09-27,Rodrygo,0.4,Positive,Another incredible game!,822
+2025-09-27,Carvajal,0.48,Positive,Pure class!,578
+2025-09-27,Joselu,0.06,Neutral,Played okay today.,1181
+2025-09-27,Joselu,-0.49,Negative,Needs to improve soon.,930
+2025-09-27,Valverde,0.87,Positive,Pure class!,1271
+2025-09-27,Nacho,-0.87,Negative,Very poor finishing.,1459
+2025-09-27,Camavinga,0.54,Positive,Unreal dribbling today.,755
+2025-09-27,Nacho,0.6,Positive,Pure class!,947
+2025-09-27,Brahim Díaz,-0.01,Neutral,Maintained composure.,1580
+2025-09-28,Kroos,0.43,Positive,So consistent and reliable!,428
+2025-09-28,Mendy,0.38,Positive,Amazing performance today!,1220
+2025-09-28,Tchouaméni,0.16,Neutral,Wasn't heavily involved.,538
+2025-09-28,Valverde,-0.79,Negative,Bad decision-making throughout.,1552
+2025-09-28,Kroos,0.1,Neutral,Played okay today.,1357
+2025-09-28,Carvajal,0.12,Neutral,Just another match.,1339
+2025-09-28,Valverde,-0.09,Neutral,"Average performance, nothing special.",951
+2025-09-28,Modric,0.58,Positive,Brilliant energy and creativity.,1965
+2025-09-28,Carvajal,-0.32,Negative,Needs to improve soon.,1815
+2025-09-28,Joselu,-0.48,Negative,Poor passing accuracy.,1377
+2025-09-28,Tchouaméni,-0.9,Negative,Not his best game.,1286
+2025-09-28,Valverde,-0.61,Negative,Needs to improve soon.,528
+2025-09-28,Rüdiger,-0.17,Neutral,Played okay today.,1604
+2025-09-28,Carvajal,0.07,Neutral,Just another match.,180
+2025-09-29,Bellingham,-0.87,Negative,Lacked intensity.,1346
+2025-09-29,Joselu,-0.35,Negative,Disappointing form.,1476
+2025-09-29,Rodrygo,-0.02,Neutral,Kept it simple.,1548
+2025-09-29,Carvajal,0.42,Positive,Amazing performance today!,516
+2025-09-29,Tchouaméni,0.81,Positive,Amazing performance today!,1175
+2025-09-29,Rodrygo,-0.05,Neutral,Could have done a bit better.,572
+2025-09-29,Rodrygo,0.59,Positive,Top-notch skills and control.,1872
+2025-09-29,Tchouaméni,0.84,Positive,World class display!,519
+2025-09-29,Joselu,-0.02,Neutral,Maintained composure.,392
+2025-09-29,Rodrygo,0.27,Neutral,Solid but not spectacular.,1744
+2025-09-29,Modric,0.35,Positive,Amazing performance today!,429
+2025-09-29,Rodrygo,-0.81,Negative,Lacked intensity.,1326
+2025-09-29,Lunin,-0.63,Negative,Very poor finishing.,1328
+2025-09-29,Mendy,0.92,Positive,Brilliant energy and creativity.,463
+2025-09-29,Bellingham,-0.88,Negative,Not his best game.,255
+2025-09-29,Mendy,-0.57,Negative,Very poor finishing.,1940
+2025-09-29,Carvajal,-0.28,Neutral,Wasn't heavily involved.,1286
+2025-09-30,Rodrygo,0.03,Neutral,Could have done a bit better.,1676
+2025-09-30,Joselu,-0.15,Neutral,Maintained composure.,124
+2025-09-30,Modric,0.05,Neutral,Could have done a bit better.,985
+2025-09-30,Rodrygo,-0.72,Negative,Not his best game.,1924
+2025-09-30,Modric,-0.92,Negative,Poor passing accuracy.,1172
+2025-09-30,Bellingham,0.13,Neutral,Just another match.,1359
+2025-09-30,Vinícius Jr,-0.45,Negative,Disappointing form.,1942
+2025-09-30,Joselu,-0.93,Negative,Disappointing form.,413
+2025-09-30,Tchouaméni,-0.21,Neutral,Decent match overall.,203
+2025-09-30,Mendy,0.35,Positive,Brilliant energy and creativity.,1068
+2025-09-30,Mendy,-0.04,Neutral,Could have done a bit better.,893
+2025-09-30,Joselu,-0.99,Negative,Poor passing accuracy.,537
+2025-09-30,Joselu,-0.01,Neutral,"Average performance, nothing special.",1672
+2025-09-30,Camavinga,-0.19,Neutral,Kept it simple.,1925
+2025-10-01,Rüdiger,0.4,Positive,Unreal dribbling today.,1258
+2025-10-01,Camavinga,-0.61,Negative,Bad decision-making throughout.,1461
+2025-10-01,Lunin,0.17,Neutral,Maintained composure.,1453
+2025-10-01,Nacho,0.98,Positive,World class display!,555
+2025-10-01,Kroos,0.56,Positive,Amazing performance today!,615
+2025-10-01,Mendy,-0.33,Negative,Defensively weak today.,985
+2025-10-01,Tchouaméni,0.12,Neutral,Maintained composure.,876
+2025-10-01,Carvajal,-0.69,Negative,Defensively weak today.,361
+2025-10-01,Lunin,0.35,Positive,Unreal dribbling today.,210
+2025-10-01,Nacho,-0.95,Negative,Lacked intensity.,1853
+2025-10-01,Bellingham,0.97,Positive,Man of the match!,1561
+2025-10-01,Valverde,0.4,Positive,So consistent and reliable!,589
+2025-10-01,Joselu,-0.88,Negative,Poor passing accuracy.,1372
+2025-10-01,Rüdiger,-0.7,Negative,Bad decision-making throughout.,932
+2025-10-01,Bellingham,0.9,Positive,Brilliant energy and creativity.,256
+2025-10-01,Carvajal,-0.81,Negative,Defensively weak today.,1224
+2025-10-01,Tchouaméni,-0.92,Negative,Not his best game.,616
+2025-10-01,Tchouaméni,-0.12,Neutral,Just another match.,1691
+2025-10-01,Kroos,-0.25,Neutral,Wasn't heavily involved.,1458
+2025-10-02,Bellingham,0.95,Positive,Amazing performance today!,279
+2025-10-02,Carvajal,-0.15,Neutral,Kept it simple.,1557
+2025-10-02,Rüdiger,0.54,Positive,World class display!,1050
+2025-10-02,Rodrygo,-0.42,Negative,Too many mistakes.,930
+2025-10-02,Mendy,-0.64,Negative,Disappointing form.,1328
+2025-10-02,Lunin,0.57,Positive,Top-notch skills and control.,1354
+2025-10-02,Vinícius Jr,0.57,Positive,Man of the match!,139
+2025-10-02,Tchouaméni,0.59,Positive,So consistent and reliable!,899
+2025-10-02,Kroos,0.81,Positive,World class display!,394
+2025-10-02,Brahim Díaz,0.5,Positive,Amazing performance today!,1347
+2025-10-02,Joselu,-0.61,Negative,Needs to improve soon.,590
+2025-10-02,Carvajal,-0.71,Negative,Defensively weak today.,1548
+2025-10-02,Joselu,-0.49,Negative,Too many mistakes.,721
+2025-10-03,Nacho,0.31,Positive,Amazing performance today!,851
+2025-10-03,Rodrygo,0.88,Positive,Man of the match!,642
+2025-10-03,Camavinga,-0.1,Neutral,Just another match.,1251
+2025-10-03,Valverde,0.51,Positive,Another incredible game!,469
+2025-10-03,Bellingham,0.74,Positive,Top-notch skills and control.,1033
+2025-10-03,Nacho,-0.99,Negative,Bad decision-making throughout.,934
+2025-10-03,Brahim Díaz,-0.21,Neutral,Played okay today.,778
+2025-10-04,Carvajal,0.42,Positive,Unreal dribbling today.,810
+2025-10-04,Bellingham,0.89,Positive,Pure class!,547
+2025-10-04,Valverde,0.51,Positive,Another incredible game!,1903
+2025-10-04,Camavinga,-0.93,Negative,Too many mistakes.,1556
+2025-10-04,Modric,0.63,Positive,Unreal dribbling today.,761
+2025-10-04,Tchouaméni,-0.65,Negative,Not his best game.,1210
+2025-10-04,Camavinga,0.58,Positive,Top-notch skills and control.,533
+2025-10-04,Joselu,0.37,Positive,Another incredible game!,1401
+2025-10-04,Nacho,0.97,Positive,Unreal dribbling today.,1492
+2025-10-05,Brahim Díaz,0.57,Positive,Another incredible game!,1695
+2025-10-05,Valverde,-0.21,Neutral,Kept it simple.,989
+2025-10-05,Lunin,0.13,Neutral,Maintained composure.,1913
+2025-10-05,Vinícius Jr,0.97,Positive,Pure class!,120
+2025-10-05,Rüdiger,0.43,Positive,Pure class!,319
+2025-10-06,Vinícius Jr,-0.16,Neutral,"Average performance, nothing special.",974
+2025-10-06,Rodrygo,-0.36,Negative,Defensively weak today.,1229
+2025-10-06,Carvajal,0.55,Positive,Brilliant energy and creativity.,399
+2025-10-06,Mendy,0.06,Neutral,Solid but not spectacular.,1600
+2025-10-06,Joselu,-0.59,Negative,Not his best game.,1289
+2025-10-06,Rüdiger,-0.5,Negative,Defensively weak today.,583
+2025-10-06,Joselu,0.66,Positive,Unreal dribbling today.,521
+2025-10-06,Rüdiger,0.49,Positive,So consistent and reliable!,1786
+2025-10-06,Modric,-0.29,Neutral,Maintained composure.,881
+2025-10-06,Nacho,0.1,Neutral,Could have done a bit better.,1349
+2025-10-06,Rüdiger,0.83,Positive,Pure class!,1401
+2025-10-06,Rodrygo,0.98,Positive,Brilliant energy and creativity.,1286
+2025-10-06,Camavinga,-0.43,Negative,Defensively weak today.,480
+2025-10-06,Rüdiger,0.7,Positive,Brilliant energy and creativity.,1379
+2025-10-06,Rodrygo,-0.03,Neutral,"Average performance, nothing special.",1034
+2025-10-06,Lunin,-0.5,Negative,Lacked intensity.,1706
+2025-10-06,Rodrygo,-0.83,Negative,Disappointing form.,1292
+2025-10-07,Brahim Díaz,-0.6,Negative,Not his best game.,1721
+2025-10-07,Kroos,-0.48,Negative,Looked frustrated.,954
+2025-10-07,Rodrygo,0.83,Positive,Amazing performance today!,1854
+2025-10-07,Camavinga,0.27,Neutral,Kept it simple.,1393
+2025-10-07,Carvajal,0.93,Positive,Unreal dribbling today.,585
+2025-10-07,Valverde,-0.42,Negative,Very poor finishing.,903
+2025-10-07,Modric,0.35,Positive,Amazing performance today!,1140
+2025-10-07,Tchouaméni,0.72,Positive,Man of the match!,483
+2025-10-07,Camavinga,-0.52,Negative,Too many mistakes.,1150
+2025-10-07,Joselu,-0.75,Negative,Bad decision-making throughout.,1176
+2025-10-07,Carvajal,-0.67,Negative,Disappointing form.,1696
+2025-10-07,Brahim Díaz,0.86,Positive,So consistent and reliable!,1928
+2025-10-08,Rodrygo,0.83,Positive,He dominated the midfield.,885
+2025-10-08,Mendy,0.06,Neutral,Regular day at the office.,436
+2025-10-08,Modric,0.03,Neutral,Maintained composure.,196
+2025-10-08,Rodrygo,-0.69,Negative,Not his best game.,1821
+2025-10-08,Rodrygo,-0.33,Negative,Looked frustrated.,277
+2025-10-08,Camavinga,0.89,Positive,Another incredible game!,1073
+2025-10-08,Carvajal,-0.71,Negative,Not his best game.,1043
+2025-10-08,Bellingham,-0.73,Negative,Needs to improve soon.,1317
+2025-10-08,Rodrygo,-0.6,Negative,Looked frustrated.,1295
+2025-10-08,Rüdiger,0.86,Positive,Amazing performance today!,1314
+2025-10-08,Mendy,0.43,Positive,He dominated the midfield.,1412
+2025-10-08,Lunin,-0.46,Negative,Very poor finishing.,404
+2025-10-08,Vinícius Jr,1.0,Positive,World class display!,1416
+2025-10-08,Camavinga,0.32,Positive,Pure class!,1048
+2025-10-09,Tchouaméni,0.34,Positive,Amazing performance today!,372
+2025-10-09,Valverde,-0.37,Negative,Defensively weak today.,217
+2025-10-09,Joselu,0.92,Positive,Top-notch skills and control.,593
+2025-10-09,Nacho,-0.37,Negative,Looked frustrated.,1759
+2025-10-09,Nacho,-0.71,Negative,Too many mistakes.,1247
+2025-10-09,Vinícius Jr,0.25,Neutral,Wasn't heavily involved.,1885
+2025-10-09,Lunin,0.2,Neutral,Decent match overall.,184
+2025-10-09,Bellingham,0.85,Positive,Brilliant energy and creativity.,830
+2025-10-09,Lunin,-0.58,Negative,Bad decision-making throughout.,364
+2025-10-09,Joselu,-0.96,Negative,Defensively weak today.,1222
+2025-10-10,Rüdiger,0.27,Neutral,Regular day at the office.,1987
+2025-10-10,Joselu,-0.71,Negative,Very poor finishing.,1206
+2025-10-10,Carvajal,-0.91,Negative,Too many mistakes.,1473
+2025-10-10,Camavinga,-0.42,Negative,Bad decision-making throughout.,109
+2025-10-10,Nacho,-0.02,Neutral,"Average performance, nothing special.",156
+2025-10-10,Rodrygo,0.33,Positive,He dominated the midfield.,1958
+2025-10-10,Tchouaméni,0.69,Positive,Man of the match!,1809
+2025-10-10,Rodrygo,0.85,Positive,Man of the match!,885
+2025-10-10,Tchouaméni,-0.03,Neutral,Solid but not spectacular.,1310
+2025-10-10,Camavinga,-0.3,Neutral,Wasn't heavily involved.,777
+2025-10-11,Tchouaméni,0.03,Neutral,Solid but not spectacular.,615
+2025-10-11,Brahim Díaz,-0.12,Neutral,Kept it simple.,541
+2025-10-11,Mendy,0.93,Positive,Man of the match!,1371
+2025-10-11,Kroos,0.44,Positive,World class display!,578
+2025-10-11,Modric,-0.82,Negative,Lacked intensity.,845
+2025-10-11,Carvajal,0.17,Neutral,Kept it simple.,116
+2025-10-11,Nacho,-0.49,Negative,Disappointing form.,1852
+2025-10-11,Nacho,-0.79,Negative,Bad decision-making throughout.,897
+2025-10-11,Rüdiger,0.05,Neutral,Just another match.,1931
+2025-10-11,Camavinga,-0.09,Neutral,Played okay today.,570
+2025-10-12,Joselu,0.72,Positive,Another incredible game!,1798
+2025-10-12,Rüdiger,0.24,Neutral,Solid but not spectacular.,243
+2025-10-12,Valverde,0.94,Positive,Brilliant energy and creativity.,1195
+2025-10-12,Tchouaméni,0.04,Neutral,Could have done a bit better.,953
+2025-10-12,Kroos,0.64,Positive,World class display!,815
+2025-10-12,Carvajal,-0.08,Neutral,Just another match.,1871
+2025-10-12,Vinícius Jr,-0.68,Negative,Disappointing form.,443
+2025-10-12,Carvajal,-0.84,Negative,Looked frustrated.,1701
+2025-10-12,Brahim Díaz,-0.07,Neutral,Played okay today.,1999
+2025-10-12,Nacho,-0.89,Negative,Very poor finishing.,1508
+2025-10-12,Valverde,-0.22,Neutral,Kept it simple.,1386
+2025-10-12,Mendy,-0.48,Negative,Needs to improve soon.,1288
+2025-10-12,Camavinga,-0.49,Negative,Needs to improve soon.,853
+2025-10-13,Rüdiger,-1.0,Negative,Very poor finishing.,1239
+2025-10-13,Lunin,0.68,Positive,Brilliant energy and creativity.,201
+2025-10-13,Modric,-0.1,Neutral,Kept it simple.,1615
+2025-10-13,Carvajal,0.87,Positive,Top-notch skills and control.,1377
+2025-10-13,Lunin,-0.57,Negative,Needs to improve soon.,748
+2025-10-13,Rodrygo,-0.55,Negative,Defensively weak today.,1914
+2025-10-13,Bellingham,0.87,Positive,He dominated the midfield.,866
+2025-10-13,Kroos,0.92,Positive,Man of the match!,439
+2025-10-13,Rüdiger,-0.56,Negative,Needs to improve soon.,1435
+2025-10-13,Rüdiger,0.89,Positive,Amazing performance today!,1245
+2025-10-14,Lunin,0.02,Neutral,Decent match overall.,1781
+2025-10-14,Brahim Díaz,-0.12,Neutral,Just another match.,1854
+2025-10-14,Modric,-0.43,Negative,Disappointing form.,1858
+2025-10-14,Nacho,-0.25,Neutral,"Average performance, nothing special.",1398
+2025-10-14,Bellingham,0.15,Neutral,Could have done a bit better.,252
+2025-10-14,Lunin,0.03,Neutral,Kept it simple.,1332
+2025-10-14,Joselu,0.49,Positive,Another incredible game!,277
+2025-10-14,Carvajal,0.53,Positive,So consistent and reliable!,598
+2025-10-14,Nacho,-0.57,Negative,Defensively weak today.,1251
+2025-10-14,Nacho,-0.67,Negative,Disappointing form.,780
+2025-10-14,Brahim Díaz,-0.4,Negative,Disappointing form.,1948
+2025-10-15,Kroos,-0.97,Negative,Very poor finishing.,251
+2025-10-15,Modric,-0.83,Negative,Very poor finishing.,906
+2025-10-15,Vinícius Jr,-0.24,Neutral,Decent match overall.,235
+2025-10-15,Rüdiger,-0.29,Neutral,Could have done a bit better.,404
+2025-10-15,Tchouaméni,-0.14,Neutral,Played okay today.,1134
+2025-10-15,Lunin,-0.32,Negative,Poor passing accuracy.,555
+2025-10-15,Modric,0.79,Positive,Pure class!,1159
+2025-10-15,Brahim Díaz,0.59,Positive,Unreal dribbling today.,1929
+2025-10-15,Lunin,-0.83,Negative,Lacked intensity.,815
+2025-10-15,Carvajal,0.51,Positive,He dominated the midfield.,441
+2025-10-15,Nacho,-0.45,Negative,Bad decision-making throughout.,1330
+2025-10-15,Valverde,0.1,Neutral,"Average performance, nothing special.",1583
+2025-10-15,Camavinga,0.25,Neutral,Played okay today.,956
+2025-10-15,Kroos,0.38,Positive,Brilliant energy and creativity.,1427
+2025-10-15,Rüdiger,-0.67,Negative,Bad decision-making throughout.,1514
+2025-10-15,Vinícius Jr,-0.01,Neutral,Regular day at the office.,1285
+2025-10-15,Modric,0.73,Positive,Another incredible game!,197
+2025-10-15,Camavinga,-0.75,Negative,Looked frustrated.,797
+2025-10-15,Kroos,0.88,Positive,Top-notch skills and control.,326
+2025-10-16,Tchouaméni,-0.38,Negative,Poor passing accuracy.,290
+2025-10-16,Bellingham,-0.47,Negative,Not his best game.,696
+2025-10-16,Mendy,0.9,Positive,Man of the match!,1838
+2025-10-16,Brahim Díaz,0.15,Neutral,"Average performance, nothing special.",429
+2025-10-16,Joselu,-0.97,Negative,Looked frustrated.,233
+2025-10-16,Vinícius Jr,0.33,Positive,Unreal dribbling today.,121
+2025-10-16,Kroos,0.5,Positive,Brilliant energy and creativity.,1010
+2025-10-16,Carvajal,-0.31,Negative,Too many mistakes.,1312
+2025-10-16,Nacho,0.18,Neutral,Maintained composure.,547
+2025-10-16,Carvajal,-0.21,Neutral,Solid but not spectacular.,793
+2025-10-16,Lunin,0.07,Neutral,Maintained composure.,1182
+2025-10-16,Bellingham,-0.9,Negative,Lacked intensity.,1166
+2025-10-16,Kroos,-0.34,Negative,Looked frustrated.,107
+2025-10-16,Lunin,0.13,Neutral,Regular day at the office.,624
+2025-10-16,Brahim Díaz,0.06,Neutral,Maintained composure.,1867
+2025-10-16,Carvajal,-0.58,Negative,Defensively weak today.,1379
+2025-10-17,Mendy,0.17,Neutral,Solid but not spectacular.,748
+2025-10-17,Camavinga,-0.52,Negative,Defensively weak today.,432
+2025-10-17,Valverde,-0.03,Neutral,Wasn't heavily involved.,710
+2025-10-17,Nacho,-0.85,Negative,Poor passing accuracy.,1865
+2025-10-17,Bellingham,0.13,Neutral,Kept it simple.,1275
+2025-10-17,Bellingham,-0.27,Neutral,Kept it simple.,1040
+2025-10-17,Tchouaméni,0.09,Neutral,Could have done a bit better.,475
+2025-10-17,Rodrygo,0.15,Neutral,Kept it simple.,1000
+2025-10-18,Modric,0.82,Positive,Top-notch skills and control.,1915
+2025-10-18,Carvajal,0.13,Neutral,Just another match.,599
+2025-10-18,Rüdiger,0.0,Neutral,Kept it simple.,1913
+2025-10-18,Tchouaméni,0.77,Positive,So consistent and reliable!,1329
+2025-10-18,Mendy,-0.1,Neutral,Decent match overall.,1597
+2025-10-18,Joselu,-1.0,Negative,Disappointing form.,1136
+2025-10-18,Carvajal,-0.11,Neutral,Wasn't heavily involved.,291
+2025-10-18,Nacho,0.79,Positive,Another incredible game!,1825
+2025-10-18,Lunin,0.63,Positive,Pure class!,1579
+2025-10-19,Brahim Díaz,-0.5,Negative,Poor passing accuracy.,1783
+2025-10-19,Joselu,-0.22,Neutral,Solid but not spectacular.,1109
+2025-10-19,Vinícius Jr,0.6,Positive,Top-notch skills and control.,889
+2025-10-19,Rüdiger,-0.03,Neutral,Solid but not spectacular.,1551
+2025-10-19,Camavinga,0.04,Neutral,"Average performance, nothing special.",1365
+2025-10-19,Kroos,0.69,Positive,Top-notch skills and control.,1733
+2025-10-19,Nacho,0.59,Positive,World class display!,196
+2025-10-19,Joselu,-0.91,Negative,Too many mistakes.,1381
+2025-10-19,Brahim Díaz,0.56,Positive,So consistent and reliable!,983
+2025-10-19,Brahim Díaz,0.68,Positive,He dominated the midfield.,623
+2025-10-20,Bellingham,-0.66,Negative,Disappointing form.,1197
+2025-10-20,Mendy,0.37,Positive,Man of the match!,923
+2025-10-20,Joselu,-0.34,Negative,Bad decision-making throughout.,329
+2025-10-20,Modric,0.2,Neutral,Maintained composure.,396
+2025-10-20,Valverde,0.99,Positive,He dominated the midfield.,646
+2025-10-20,Vinícius Jr,-0.42,Negative,Looked frustrated.,1041
+2025-10-20,Vinícius Jr,0.24,Neutral,Maintained composure.,878
+2025-10-21,Lunin,0.79,Positive,Pure class!,601
+2025-10-21,Rüdiger,-0.7,Negative,Disappointing form.,1317
+2025-10-21,Vinícius Jr,0.11,Neutral,Regular day at the office.,600
+2025-10-21,Lunin,0.34,Positive,Unreal dribbling today.,1638
+2025-10-21,Valverde,-0.64,Negative,Bad decision-making throughout.,626
+2025-10-21,Carvajal,0.74,Positive,Brilliant energy and creativity.,1377
+2025-10-21,Tchouaméni,-0.47,Negative,Poor passing accuracy.,1654
+2025-10-21,Bellingham,-0.06,Neutral,Maintained composure.,283
+2025-10-21,Lunin,-0.23,Neutral,Maintained composure.,1192
+2025-10-21,Lunin,-0.43,Negative,Very poor finishing.,1085
+2025-10-21,Carvajal,0.05,Neutral,Played okay today.,725
+2025-10-21,Carvajal,0.5,Positive,Man of the match!,510
+2025-10-21,Lunin,-0.71,Negative,Bad decision-making throughout.,947
+2025-10-21,Brahim Díaz,-0.17,Neutral,Played okay today.,507
+2025-10-21,Lunin,0.96,Positive,Top-notch skills and control.,509
+2025-10-21,Rüdiger,-0.61,Negative,Bad decision-making throughout.,1634
+2025-10-21,Nacho,-0.33,Negative,Poor passing accuracy.,568
+2025-10-22,Joselu,-0.32,Negative,Very poor finishing.,282
+2025-10-22,Bellingham,0.79,Positive,Amazing performance today!,629
+2025-10-22,Valverde,1.0,Positive,Unreal dribbling today.,221
+2025-10-22,Modric,-0.62,Negative,Bad decision-making throughout.,613
+2025-10-22,Joselu,0.12,Neutral,Maintained composure.,255
+2025-10-22,Camavinga,0.57,Positive,Unreal dribbling today.,1152
+2025-10-22,Mendy,0.56,Positive,Pure class!,922
+2025-10-22,Carvajal,0.62,Positive,World class display!,1442
+2025-10-22,Camavinga,0.5,Positive,Top-notch skills and control.,1196
+2025-10-22,Valverde,-0.84,Negative,Defensively weak today.,1524
+2025-10-22,Rüdiger,-0.85,Negative,Very poor finishing.,237
+2025-10-22,Bellingham,0.92,Positive,Amazing performance today!,288
+2025-10-22,Modric,0.57,Positive,Top-notch skills and control.,395
+2025-10-22,Mendy,-0.09,Neutral,Regular day at the office.,535
+2025-10-22,Modric,-0.51,Negative,Defensively weak today.,1168
+2025-10-22,Tchouaméni,0.97,Positive,Another incredible game!,126
+2025-10-23,Vinícius Jr,0.93,Positive,Another incredible game!,660
+2025-10-23,Carvajal,0.66,Positive,Pure class!,1852
+2025-10-23,Nacho,-0.49,Negative,Too many mistakes.,1184
+2025-10-23,Bellingham,0.06,Neutral,Solid but not spectacular.,1167
+2025-10-23,Vinícius Jr,-0.9,Negative,Very poor finishing.,616
+2025-10-23,Rüdiger,0.01,Neutral,Solid but not spectacular.,1230
+2025-10-23,Mendy,-0.32,Negative,Poor passing accuracy.,1224
+2025-10-23,Mendy,0.72,Positive,Pure class!,368
+2025-10-23,Bellingham,-0.42,Negative,Too many mistakes.,1233
+2025-10-23,Bellingham,0.69,Positive,World class display!,1416
+2025-10-23,Carvajal,0.37,Positive,Brilliant energy and creativity.,1716
+2025-10-23,Tchouaméni,0.02,Neutral,"Average performance, nothing special.",443
+2025-10-23,Rüdiger,0.08,Neutral,Regular day at the office.,338
+2025-10-23,Mendy,-0.86,Negative,Disappointing form.,1341
+2025-10-23,Lunin,-0.25,Neutral,Maintained composure.,165
+2025-10-23,Rodrygo,0.18,Neutral,Wasn't heavily involved.,409
+2025-10-23,Camavinga,-0.11,Neutral,"Average performance, nothing special.",1005
+2025-10-24,Bellingham,-0.08,Neutral,Could have done a bit better.,699
+2025-10-24,Valverde,-0.13,Neutral,Could have done a bit better.,752
+2025-10-24,Vinícius Jr,-0.72,Negative,Disappointing form.,1456
+2025-10-24,Camavinga,0.68,Positive,Amazing performance today!,1024
+2025-10-24,Nacho,0.84,Positive,Brilliant energy and creativity.,386
+2025-10-24,Vinícius Jr,0.85,Positive,So consistent and reliable!,1110
+2025-10-24,Lunin,0.91,Positive,World class display!,1524
+2025-10-24,Valverde,-0.57,Negative,Not his best game.,943
